@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#1F6F6A">
+  <title>Calendario de contenidos · Ramón del Pozo Kids</title>
+  <link rel="icon" href="../marca/logo-kids.jpg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="calendario.css">
+</head>
+<body>
+  <header class="top">
+    <img class="logo" src="../marca/logo-kids.jpg" width="44" height="44" alt="">
+    <div class="brand"><strong>Ramón del Pozo</strong><span>CALENDARIO</span></div>
+    <nav>
+      <a class="quiet" href="../index.html">Web</a>
+    </nav>
+  </header>
+
+  <div class="wrap">
+    <section class="intro">
+      <div>
+        <p class="eyebrow">RAMÓN DEL POZO KIDS · ESTUDIO</p>
+        <h1>Tu próximo vídeo empieza aquí</h1>
+        <p>Organiza ideas, producción y publicaciones en un solo lugar. Los cambios se guardan en este navegador.</p>
+      </div>
+      <button class="btn btn-primary" type="button" id="crear-hoy">＋ Nueva pieza</button>
+    </section>
+
+    <div class="stats" aria-label="Resumen de producción">
+      <div class="stat"><b id="st-total">0</b><span>En el calendario</span></div>
+      <div class="stat"><b id="st-pend">0</b><span>Pendientes</span></div>
+      <div class="stat"><b id="st-prod">0</b><span>En producción</span></div>
+      <div class="stat"><b id="st-prog">0</b><span>Programados</span></div>
+      <div class="stat">
+        <b id="st-pub">0</b><span>Publicados</span>
+        <div class="bar" aria-hidden="true"><i id="st-bar"></i></div>
+        <span id="st-pct">0%</span>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <h2 class="toolbar-title">Planificación</h2>
+      <div class="seg" role="tablist" aria-label="Vistas del calendario">
+        <button type="button" class="is-on" id="vista-semana" role="tab" aria-selected="true">Semana</button>
+        <button type="button" id="vista-mes" role="tab" aria-selected="false">Mes</button>
+        <button type="button" id="vista-lista" role="tab" aria-selected="false">Lista</button>
+        <button type="button" id="vista-panel" role="tab" aria-selected="false">Producción</button>
+      </div>
+      <label class="search-wrap"><span class="sr-only">Buscar contenidos</span>
+        <input id="buscar" type="search" placeholder="Buscar por título, categoría o escenario…" autocomplete="off">
+      </label>
+      <label class="filter-wrap"><span class="sr-only">Filtrar por estado</span>
+        <select id="filtro-estado">
+          <option value="">Todos los estados</option>
+          <option value="idea">Idea</option><option value="pendiente">Pendiente</option>
+          <option value="guion">Guion preparado</option><option value="musica">Música preparada</option>
+          <option value="escenas">Escenas en producción</option><option value="animacion">Animación terminada</option>
+          <option value="edicion">Edición</option><option value="revision">Revisión</option>
+          <option value="programado">Programado</option><option value="publicado">Publicado</option>
+        </select>
+      </label>
+      <button class="btn btn-ghost small" type="button" id="prev">Anterior</button>
+      <strong id="range" aria-live="polite"></strong>
+      <button class="btn btn-ghost small" type="button" id="next">Siguiente</button>
+      <button class="btn btn-ghost small" type="button" id="hoy">Hoy</button>
+      <button class="btn btn-gold" type="button" id="gen-idea">Generar nuevas ideas</button>
+      <button class="btn btn-primary small" type="button" id="gen-semana">Rellenar 1 semana</button>
+      <button class="btn btn-primary small" type="button" id="gen-mes">Rellenar 5 semanas</button>
+      <button class="btn btn-ghost small" type="button" id="exp-json">Copia JSON</button>
+      <button class="btn btn-ghost small" type="button" id="exp-csv">Excel (CSV)</button>
+      <button class="btn btn-ghost small" type="button" id="exp-pdf">PDF / imprimir</button>
+      <button class="btn btn-ghost small" type="button" id="imp">Recuperar</button>
+      <input id="file" type="file" accept="application/json" hidden>
+    </div>
+    <p class="note strategy-note"><strong>Ritmo editorial:</strong> lunes historias · martes Shorts musicales · miércoles números · jueves aventuras · viernes colores · sábado juegos · domingo especial. Mantén la identidad visual de Leo, Luna, Toby y Bombo. Las publicaciones de YouTube siempre se confirman manualmente.</p>
+    <p class="storage-note"><span aria-hidden="true">●</span> Guardado local en este navegador · Exporta una copia JSON periódicamente para no perder tu planificación.</p>
+    <div class="legend" id="legend"></div>
+    <div id="board"></div>
+  </div>
+
+  <div class="modal" id="ficha" hidden>
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="ficha-tit" tabindex="-1">
+      <h2 id="ficha-tit">Ficha</h2>
+      <form id="form-ficha">
+        <div class="grid-form">
+          <label>Título <input name="titulo" required></label>
+          <label>Fecha de publicación <input name="fecha" type="date" required></label>
+          <label class="full">Descripción <textarea name="descripcion"></textarea></label>
+          <label>Categoría
+            <select name="categoria">
+              <option value="historia">Historia</option>
+              <option value="short-musical">Short musical</option>
+              <option value="numeros">Números</option>
+              <option value="aventura">Aventura</option>
+              <option value="colores">Colores</option>
+              <option value="juego">Juego</option>
+              <option value="especial">Especial</option>
+            </select>
+          </label>
+          <label>Tipo de vídeo <input name="tipo"></label>
+          <label>Duración <input name="duracion"></label>
+          <label>Formato
+            <select name="formato">
+              <option value="16:9">Horizontal 16:9</option>
+              <option value="9:16">Vertical 9:16</option>
+            </select>
+          </label>
+          <label>Estado de producción
+            <select name="estado">
+              <option value="idea">Idea</option>
+              <option value="pendiente">Pendiente</option>
+              <option value="guion">Guion preparado</option>
+              <option value="musica">Música preparada</option>
+              <option value="escenas">Escenas en producción</option>
+              <option value="animacion">Animación terminada</option>
+              <option value="edicion">Edición</option>
+              <option value="revision">Revisión</option>
+              <option value="programado">Programado</option>
+              <option value="publicado">Publicado</option>
+            </select>
+          </label>
+          <label>Escenario <input name="escenario"></label>
+          <label class="full">Objetivo educativo o narrativo <textarea name="objetivo"></textarea></label>
+          <div class="full">
+            <p class="note" style="margin:0 0 6px">Protagonistas (identidad fija)</p>
+            <div class="checks">
+              <label><input type="checkbox" name="personajes" value="leo" checked> Leo</label>
+              <label><input type="checkbox" name="personajes" value="luna" checked> Luna</label>
+              <label><input type="checkbox" name="personajes" value="toby" checked> Toby</label>
+              <label><input type="checkbox" name="personajes" value="bombo" checked> Bombo</label>
+            </div>
+          </div>
+          <label class="full">Guion <textarea name="guion"></textarea></label>
+          <label class="full">Letra de la canción <textarea name="letra"></textarea></label>
+          <label class="full">Prompt musical (Suno) <textarea name="suno"></textarea></label>
+          <label class="full">Prompt visual <textarea name="visual"></textarea></label>
+          <label class="full">Prompts de animación <textarea name="animacion"></textarea></label>
+          <label>Miniatura (ruta o URL) <input name="miniatura" placeholder="img/…" autocomplete="off"></label>
+          <label class="full">Subtítulos <textarea name="subtitulos"></textarea></label>
+          <label class="full">Observaciones <textarea name="notas"></textarea></label>
+          <h3 class="full" style="margin:8px 0 0;font-family:Fraunces,serif">YouTube (manual, nunca automático)</h3>
+          <label>Título definitivo <input name="ytTitulo"></label>
+          <label>Fecha YouTube <input name="ytFecha" type="date"></label>
+          <label class="full">Descripción YouTube <textarea name="ytDescripcion"></textarea></label>
+          <label class="full">Etiquetas <input name="ytTags"></label>
+          <label>Enlace <input name="ytUrl" type="url" inputmode="url" placeholder="https://youtube.com/…"></label>
+          <label>ID del vídeo <input name="ytId"></label>
+          <label>Audiencia
+            <select name="ytAudiencia">
+              <option>Hecho para niños</option>
+              <option>No hecho para niños</option>
+            </select>
+          </label>
+          <label>Estado de publicación
+            <select name="ytEstado">
+              <option value="no publicado">No publicado</option>
+              <option value="listo para subir">Listo para subir</option>
+              <option value="programado">Programado en YouTube</option>
+              <option value="publicado">Publicado</option>
+            </select>
+          </label>
+        </div>
+      </form>
+      <div class="sheet-actions">
+        <button class="btn btn-primary" type="button" id="guardar-ficha">Guardar cambios</button>
+        <button class="btn btn-gold" type="button" id="idea-ficha">Otra idea para este día</button>
+        <button class="btn btn-ghost" type="button" id="prompts-ficha">Regenerar prompts</button>
+        <button class="btn btn-ghost" type="button" id="export-ficha">Exportar ficha</button>
+        <button class="btn btn-ghost" type="button" id="borrar-ficha">Borrar</button>
+        <button class="btn btn-ghost" type="button" id="cerrar-ficha">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <script src="biblia.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
