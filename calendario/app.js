@@ -217,6 +217,24 @@
         ytDescripcion: "Leo, Luna, Toby y Bombo buscan las letras que faltan.",
         ytTags: "Ramón del Pozo Kids, letras perdidas, abecedario",
         ytEstado: "programado 15 dic"
+      }),
+      pieza({
+        id: "c-misterio-letras-short-2026-12-16",
+        fecha: "2026-12-16",
+        titulo: "El misterio de las letras perdidas (Short)",
+        descripcion: "Short con enlace al vídeo largo.",
+        categoria: "letras",
+        duracion: "0:55",
+        tipo: "El misterio de las letras perdidas",
+        escenario: "Libro mágico",
+        objetivo: "Letras del abecedario, con Ñ.",
+        miniatura: "img/piezas/misterio-letras.jpg",
+        estado: "programado",
+        notas: "YouTube Short 16 dic 08:00. https://www.youtube.com/watch?v=D4L6Nk5OMhc → https://www.youtube.com/watch?v=EtBnmYvA7JU",
+        ytTitulo: "El misterio de las letras perdidas #shorts #cancionesinfantiles",
+        ytDescripcion: "El misterio de las letras perdidas. Vídeo completo enlazado.",
+        ytTags: "Ramón del Pozo Kids, letras perdidas, Shorts",
+        ytEstado: "programado 16 dic"
       })
     ];
     var n = 0;
@@ -848,6 +866,24 @@
         ytDescripcion: "Leo, Luna, Toby y Bombo buscan las letras que faltan.",
         ytTags: "Ramón del Pozo Kids, letras perdidas, abecedario",
         ytEstado: "programado 15 dic"
+      }),
+      pieza({
+        id: "c-misterio-letras-short-2026-12-16",
+        fecha: "2026-12-16",
+        titulo: "El misterio de las letras perdidas (Short)",
+        descripcion: "Short con enlace al vídeo largo.",
+        categoria: "letras",
+        duracion: "0:55",
+        tipo: "El misterio de las letras perdidas",
+        escenario: "Libro mágico",
+        objetivo: "Letras del abecedario, con Ñ.",
+        miniatura: "img/piezas/misterio-letras.jpg",
+        estado: "programado",
+        notas: "YouTube Short 16 dic 08:00. https://www.youtube.com/watch?v=D4L6Nk5OMhc → https://www.youtube.com/watch?v=EtBnmYvA7JU",
+        ytTitulo: "El misterio de las letras perdidas #shorts #cancionesinfantiles",
+        ytDescripcion: "El misterio de las letras perdidas. Vídeo completo enlazado.",
+        ytTags: "Ramón del Pozo Kids, letras perdidas, Shorts",
+        ytEstado: "programado 16 dic"
       })
     ];
     save();
