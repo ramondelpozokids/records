@@ -163,6 +163,42 @@
         ytDescripcion: "Del 21 al 30. Vídeo completo enlazado.",
         ytTags: "Ramón del Pozo Kids, números 21 al 30, Shorts",
         ytEstado: "programado 9 dic"
+      }),
+      pieza({
+        id: "c-verduras-2026-12-13",
+        fecha: "2026-12-13",
+        titulo: "Las verduras son mis amigas",
+        descripcion: "Canción de verduras con Leo, Luna, Toby y Bombo.",
+        categoria: "cancion",
+        duracion: "2:52",
+        tipo: "Las verduras son mis amigas",
+        escenario: "Huerto",
+        objetivo: "Reconocer verduras cantando.",
+        miniatura: "img/piezas/verduras.jpg",
+        estado: "programado",
+        notas: "YouTube 13 dic 08:00. https://www.youtube.com/watch?v=zsBDR0P978s",
+        ytTitulo: "Las verduras son mis amigas | Canción infantil",
+        ytDescripcion: "Leo, Luna, Toby y Bombo cantan con zanahoria, tomate, brócoli y guisantes.",
+        ytTags: "Ramón del Pozo Kids, verduras, canción infantil",
+        ytEstado: "programado 13 dic"
+      }),
+      pieza({
+        id: "c-verduras-short-2026-12-14",
+        fecha: "2026-12-14",
+        titulo: "Las verduras son mis amigas (Short)",
+        descripcion: "Short del estribillo, con enlace al vídeo largo.",
+        categoria: "cancion",
+        duracion: "0:53",
+        tipo: "Las verduras son mis amigas",
+        escenario: "Huerto",
+        objetivo: "Reconocer verduras cantando.",
+        miniatura: "img/piezas/verduras.jpg",
+        estado: "programado",
+        notas: "YouTube Short 14 dic 08:00. https://www.youtube.com/watch?v=s_n7YViMX0A → https://www.youtube.com/watch?v=zsBDR0P978s",
+        ytTitulo: "¡Qué ricas son! Las verduras son mis amigas #shorts #cancionesinfantiles",
+        ytDescripcion: "¡Verduras, verduras! Vídeo completo enlazado.",
+        ytTags: "Ramón del Pozo Kids, verduras, Shorts",
+        ytEstado: "programado 14 dic"
       })
     ];
     var n = 0;
@@ -740,6 +776,42 @@
         ytDescripcion: "Del 21 al 30. Vídeo completo enlazado.",
         ytTags: "Ramón del Pozo Kids, números 21 al 30, Shorts",
         ytEstado: "programado 9 dic"
+      }),
+      pieza({
+        id: "c-verduras-2026-12-13",
+        fecha: "2026-12-13",
+        titulo: "Las verduras son mis amigas",
+        descripcion: "Canción de verduras con Leo, Luna, Toby y Bombo.",
+        categoria: "cancion",
+        duracion: "2:52",
+        tipo: "Las verduras son mis amigas",
+        escenario: "Huerto",
+        objetivo: "Reconocer verduras cantando.",
+        miniatura: "img/piezas/verduras.jpg",
+        estado: "programado",
+        notas: "YouTube 13 dic 08:00. https://www.youtube.com/watch?v=zsBDR0P978s",
+        ytTitulo: "Las verduras son mis amigas | Canción infantil",
+        ytDescripcion: "Leo, Luna, Toby y Bombo cantan con zanahoria, tomate, brócoli y guisantes.",
+        ytTags: "Ramón del Pozo Kids, verduras, canción infantil",
+        ytEstado: "programado 13 dic"
+      }),
+      pieza({
+        id: "c-verduras-short-2026-12-14",
+        fecha: "2026-12-14",
+        titulo: "Las verduras son mis amigas (Short)",
+        descripcion: "Short del estribillo, con enlace al vídeo largo.",
+        categoria: "cancion",
+        duracion: "0:53",
+        tipo: "Las verduras son mis amigas",
+        escenario: "Huerto",
+        objetivo: "Reconocer verduras cantando.",
+        miniatura: "img/piezas/verduras.jpg",
+        estado: "programado",
+        notas: "YouTube Short 14 dic 08:00. https://www.youtube.com/watch?v=s_n7YViMX0A → https://www.youtube.com/watch?v=zsBDR0P978s",
+        ytTitulo: "¡Qué ricas son! Las verduras son mis amigas #shorts #cancionesinfantiles",
+        ytDescripcion: "¡Verduras, verduras! Vídeo completo enlazado.",
+        ytTags: "Ramón del Pozo Kids, verduras, Shorts",
+        ytEstado: "programado 14 dic"
       })
     ];
     save();
