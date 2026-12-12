@@ -199,6 +199,24 @@
         ytDescripcion: "¡Verduras, verduras! Vídeo completo enlazado.",
         ytTags: "Ramón del Pozo Kids, verduras, Shorts",
         ytEstado: "programado 14 dic"
+      }),
+      pieza({
+        id: "c-misterio-letras-2026-12-15",
+        fecha: "2026-12-15",
+        titulo: "El misterio de las letras perdidas",
+        descripcion: "Historia: las letras se han ido del libro y hay que buscarlas.",
+        categoria: "letras",
+        duracion: "1:48",
+        tipo: "El misterio de las letras perdidas",
+        escenario: "Libro mágico",
+        objetivo: "Letras del abecedario, con Ñ.",
+        miniatura: "img/piezas/misterio-letras.jpg",
+        estado: "programado",
+        notas: "YouTube 15 dic 08:00. https://www.youtube.com/watch?v=EtBnmYvA7JU",
+        ytTitulo: "El misterio de las letras perdidas | Canción del abecedario",
+        ytDescripcion: "Leo, Luna, Toby y Bombo buscan las letras que faltan.",
+        ytTags: "Ramón del Pozo Kids, letras perdidas, abecedario",
+        ytEstado: "programado 15 dic"
       })
     ];
     var n = 0;
@@ -812,6 +830,24 @@
         ytDescripcion: "¡Verduras, verduras! Vídeo completo enlazado.",
         ytTags: "Ramón del Pozo Kids, verduras, Shorts",
         ytEstado: "programado 14 dic"
+      }),
+      pieza({
+        id: "c-misterio-letras-2026-12-15",
+        fecha: "2026-12-15",
+        titulo: "El misterio de las letras perdidas",
+        descripcion: "Historia: las letras se han ido del libro y hay que buscarlas.",
+        categoria: "letras",
+        duracion: "1:48",
+        tipo: "El misterio de las letras perdidas",
+        escenario: "Libro mágico",
+        objetivo: "Letras del abecedario, con Ñ.",
+        miniatura: "img/piezas/misterio-letras.jpg",
+        estado: "programado",
+        notas: "YouTube 15 dic 08:00. https://www.youtube.com/watch?v=EtBnmYvA7JU",
+        ytTitulo: "El misterio de las letras perdidas | Canción del abecedario",
+        ytDescripcion: "Leo, Luna, Toby y Bombo buscan las letras que faltan.",
+        ytTags: "Ramón del Pozo Kids, letras perdidas, abecedario",
+        ytEstado: "programado 15 dic"
       })
     ];
     save();
