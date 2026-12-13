@@ -235,6 +235,42 @@
         ytDescripcion: "El misterio de las letras perdidas. Vídeo completo enlazado.",
         ytTags: "Ramón del Pozo Kids, letras perdidas, Shorts",
         ytEstado: "programado 17 dic"
+      }),
+      pieza({
+        id: "c-habitos-2026-12-19",
+        fecha: "2026-12-19",
+        titulo: "Aprendemos los hábitos",
+        descripcion: "Canción: diez hábitos buenos con Leo, Luna, Toby y Bombo.",
+        categoria: "cancion",
+        duracion: "5:41",
+        tipo: "Aprendemos los hábitos",
+        escenario: "Jardín y casa",
+        objetivo: "Compartir, agradecer, recoger, lavarse, vestirse, cruzar, oscuridad, turno, ayudar, naturaleza.",
+        miniatura: "img/piezas/habitos.jpg",
+        estado: "programado",
+        notas: "YouTube 19 dic 08:00. https://www.youtube.com/watch?v=FPfOcMTRXns",
+        ytTitulo: "Aprendemos los hábitos | Pequeños hábitos, grandes aprendizajes",
+        ytDescripcion: "Leo, Luna, Toby y Bombo cantan 10 hábitos.",
+        ytTags: "Ramón del Pozo Kids, hábitos, canciones infantiles",
+        ytEstado: "programado 19 dic"
+      }),
+      pieza({
+        id: "c-habitos-short-2026-12-20",
+        fecha: "2026-12-20",
+        titulo: "Aprendemos los hábitos (Short)",
+        descripcion: "Short con enlace al vídeo largo.",
+        categoria: "cancion",
+        duracion: "0:54",
+        tipo: "Aprendemos los hábitos",
+        escenario: "Jardín y casa",
+        objetivo: "Estribillo de hábitos.",
+        miniatura: "img/piezas/habitos.jpg",
+        estado: "programado",
+        notas: "YouTube Short 20 dic 08:00. https://www.youtube.com/watch?v=R_gZ2JMSvO4 → https://www.youtube.com/watch?v=FPfOcMTRXns",
+        ytTitulo: "Aprendemos los hábitos #shorts #cancionesinfantiles",
+        ytDescripcion: "Aprendemos los hábitos. Vídeo completo enlazado.",
+        ytTags: "Ramón del Pozo Kids, hábitos, Shorts",
+        ytEstado: "programado 20 dic"
       })
     ];
     var n = 0;
@@ -884,6 +920,42 @@
         ytDescripcion: "El misterio de las letras perdidas. Vídeo completo enlazado.",
         ytTags: "Ramón del Pozo Kids, letras perdidas, Shorts",
         ytEstado: "programado 17 dic"
+      }),
+      pieza({
+        id: "c-habitos-2026-12-19",
+        fecha: "2026-12-19",
+        titulo: "Aprendemos los hábitos",
+        descripcion: "Canción: diez hábitos buenos con Leo, Luna, Toby y Bombo.",
+        categoria: "cancion",
+        duracion: "5:41",
+        tipo: "Aprendemos los hábitos",
+        escenario: "Jardín y casa",
+        objetivo: "Compartir, agradecer, recoger, lavarse, vestirse, cruzar, oscuridad, turno, ayudar, naturaleza.",
+        miniatura: "img/piezas/habitos.jpg",
+        estado: "programado",
+        notas: "YouTube 19 dic 08:00. https://www.youtube.com/watch?v=FPfOcMTRXns",
+        ytTitulo: "Aprendemos los hábitos | Pequeños hábitos, grandes aprendizajes",
+        ytDescripcion: "Leo, Luna, Toby y Bombo cantan 10 hábitos.",
+        ytTags: "Ramón del Pozo Kids, hábitos, canciones infantiles",
+        ytEstado: "programado 19 dic"
+      }),
+      pieza({
+        id: "c-habitos-short-2026-12-20",
+        fecha: "2026-12-20",
+        titulo: "Aprendemos los hábitos (Short)",
+        descripcion: "Short con enlace al vídeo largo.",
+        categoria: "cancion",
+        duracion: "0:54",
+        tipo: "Aprendemos los hábitos",
+        escenario: "Jardín y casa",
+        objetivo: "Estribillo de hábitos.",
+        miniatura: "img/piezas/habitos.jpg",
+        estado: "programado",
+        notas: "YouTube Short 20 dic 08:00. https://www.youtube.com/watch?v=R_gZ2JMSvO4 → https://www.youtube.com/watch?v=FPfOcMTRXns",
+        ytTitulo: "Aprendemos los hábitos #shorts #cancionesinfantiles",
+        ytDescripcion: "Aprendemos los hábitos. Vídeo completo enlazado.",
+        ytTags: "Ramón del Pozo Kids, hábitos, Shorts",
+        ytEstado: "programado 20 dic"
       })
     ];
     save();
