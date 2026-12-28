@@ -341,28 +341,48 @@ p { margin: 0; }
   color: #fae3a2;
 }
 
-/* —— Hero editorial canónico —— */
+/* —— Hero / Cabecera principal del sello —— */
 .hero {
-  padding: clamp(2.4rem, 5vw, 4.2rem) 0 clamp(2.2rem, 4vw, 3.2rem);
+  position: relative;
+  overflow: hidden;
+  padding: clamp(2.4rem, 5vw, 4rem) 0 clamp(2.2rem, 4vw, 3.2rem);
+  background:
+    radial-gradient(ellipse 65% 75% at 85% 15%, rgba(232, 184, 74, 0.22), transparent 60%),
+    radial-gradient(ellipse 55% 60% at 10% 85%, rgba(47, 127, 163, 0.24), transparent 65%),
+    linear-gradient(135deg, #0d2e2b 0%, #14433f 55%, #19544e 100%);
+  color: #fffdf8;
+  border-bottom: 4px solid var(--gold);
+}
+
+.hero h1 {
+  color: #fff;
+  font-size: clamp(2rem, 4.3vw, 3.35rem);
+}
+
+.hero-brand-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
 }
 
 .hero-grid {
   display: grid;
-  grid-template-columns: 1.05fr 0.95fr;
-  gap: clamp(1.8rem, 4vw, 3.4rem);
+  grid-template-columns: 1.08fr 0.92fr;
+  gap: clamp(1.8rem, 4vw, 3.2rem);
   align-items: center;
 }
 
 .hero-copy {
   display: grid;
-  gap: 1.15rem;
+  gap: 1.05rem;
   justify-items: start;
 }
 
 .hero-sub {
-  font-size: clamp(1.04rem, 1.6vw, 1.18rem);
-  color: var(--ink-soft);
-  max-width: 34rem;
+  font-size: clamp(1.03rem, 1.55vw, 1.16rem);
+  color: rgba(255, 253, 248, 0.9);
+  max-width: 36rem;
 }
 
 .hero-actions {
@@ -376,7 +396,7 @@ p { margin: 0; }
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem 0.65rem;
-  margin-top: 0.4rem;
+  margin-top: 0.35rem;
   list-style: none;
   padding: 0;
 }
@@ -385,13 +405,13 @@ p { margin: 0; }
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
-  font-size: 0.84rem;
-  font-weight: 600;
-  color: var(--teal-deep);
-  background: var(--paper);
-  border: 1px solid var(--line);
+  font-size: 0.83rem;
+  font-weight: 700;
+  color: #fae3a2;
+  background: rgba(255, 255, 255, 0.09);
+  border: 1px solid rgba(255, 255, 255, 0.2);
   border-radius: 999px;
-  padding: 0.38rem 0.78rem;
+  padding: 0.36rem 0.82rem;
 }
 
 .hero-visual {
@@ -400,11 +420,11 @@ p { margin: 0; }
 
 .hero-stage-card {
   position: relative;
-  background: linear-gradient(155deg, #ffffff 0%, #f7efe0 100%);
-  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.96);
+  border: 2px solid rgba(232, 184, 74, 0.6);
   border-radius: var(--radius-lg);
-  padding: 0.9rem;
-  box-shadow: var(--shadow-lg);
+  padding: 0.75rem;
+  box-shadow: 0 24px 56px rgba(0, 0, 0, 0.34);
 }
 
 .hero-stage-card img.hero-photo {
@@ -412,7 +432,7 @@ p { margin: 0; }
   aspect-ratio: 16 / 10;
   object-fit: cover;
   object-position: center 22%;
-  border-radius: calc(var(--radius-lg) - 0.5rem);
+  border-radius: calc(var(--radius-lg) - 0.45rem);
   background: #f3e8d2;
 }
 
@@ -425,17 +445,17 @@ p { margin: 0; }
   border-radius: 50%;
   object-fit: cover;
   background: #0a2230;
-  box-shadow: 0 12px 28px rgba(12, 43, 40, 0.28), 0 0 0 4px var(--paper);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.38), 0 0 0 4px var(--gold);
 }
 
 .hero-caption-pill {
   position: absolute;
   right: 1.4rem;
   bottom: -0.9rem;
-  background: var(--teal-ink);
-  color: #fff;
+  background: var(--gold);
+  color: var(--teal-ink);
   font-size: 0.8rem;
-  font-weight: 700;
+  font-weight: 800;
   padding: 0.48rem 0.95rem;
   border-radius: 999px;
   box-shadow: var(--shadow-md);
@@ -443,18 +463,18 @@ p { margin: 0; }
 
 /* —— Franja de datos reales —— */
 .facts-strip {
-  margin-top: 1.2rem;
+  margin-top: 2rem;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 0.9rem;
 }
 
 .fact-box {
-  background: var(--paper);
-  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.18);
   border-radius: var(--radius);
-  padding: 1rem 1.2rem;
-  box-shadow: var(--shadow-sm);
+  padding: 0.95rem 1.15rem;
+  backdrop-filter: blur(6px);
 }
 
 .fact-box strong {
@@ -462,12 +482,12 @@ p { margin: 0; }
   font-family: var(--font-display);
   font-size: clamp(1.5rem, 2.5vw, 2rem);
   line-height: 1.05;
-  color: var(--teal-deep);
+  color: var(--gold);
 }
 
 .fact-box span {
   font-size: 0.85rem;
-  color: var(--ink-soft);
+  color: rgba(255, 253, 248, 0.88);
   font-weight: 600;
 }
 
