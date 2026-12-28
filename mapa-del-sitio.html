@@ -1,51 +1,81 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="index,follow">
-  <meta name="description" content="Mapa del sitio de Ramón del Pozo Kids: personajes, canciones, historias, aprendizaje y recursos para familias.">
-  <title>Mapa del sitio | Ramón del Pozo Kids</title>
-  <link rel="stylesheet" href="css/estilos.css">
+  <meta name="theme-color" content="#123C39">
+  <meta name="description" content="Mapa del sitio de Ramón del Pozo Kids Records: estrenos, vídeos, sello, personajes, aprendizaje, libros, galería y recursos para familias.">
+  <title>Mapa del sitio | Ramón del Pozo Kids Records</title>
+  <link rel="icon" href="img/sello-kids-records-web.jpg" type="image/jpeg">
+  <link rel="canonical" href="https://ramondelpozokids.github.io/records/mapa-del-sitio.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/records-v2.css">
+  <style>
+    .sitemap-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.4rem; margin-top: 1.2rem; }
+    .sitemap-card { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 1.4rem 1.6rem; box-shadow: var(--shadow-sm); }
+    .sitemap-card ul { list-style: none; margin: 0.7rem 0 0; padding: 0; display: grid; gap: 0.45rem; }
+    .sitemap-card a { font-weight: 600; text-decoration: none; }
+    .sitemap-card a:hover { text-decoration: underline; }
+    @media (max-width: 720px) { .sitemap-grid { grid-template-columns: 1fr; } }
+  </style>
 </head>
 <body>
-  <main class="wrap section" id="contenido">
-    <p><a href="index.html">← Volver a Ramón del Pozo Kids</a></p>
-    <h1>Mapa del sitio</h1>
-    <p class="muted">Encuentra las secciones principales de Ramón del Pozo Kids.</p>
-    <h2>Explora la web</h2>
-    <ul class="list-clean">
-      <li><a href="index.html#inicio">Inicio</a></li>
-      <li><a href="index.html#sello">Sello Ramón del Pozo Kids Records</a></li>
-      <li><a href="index.html#personajes">Nuestros personajes: Leo, Luna, Toby y Bombo</a></li>
-      <li><a href="index.html#recopilaciones">Recopilaciones largas</a></li>
-      <li><a href="index.html#galeria">Galería de escenas</a></li>
-      <li><a href="index.html#canciones">Canciones</a></li>
-      <li><a href="index.html#aventuras">Historias y aventuras</a></li>
-      <li><a href="index.html#aprender">Aprender</a>
+  <a class="skip" href="#contenido">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html">
+        <img src="img/sello-kids-records-web.jpg" width="48" height="48" alt="Sello Ramón del Pozo Kids Records">
+        <span class="brand-text"><strong>Ramón del Pozo</strong><span>Kids Records</span></span>
+      </a>
+      <a class="btn btn-ghost btn-sm" href="index.html">← Volver al inicio</a>
+    </div>
+  </header>
+
+  <main id="contenido" class="wrap section">
+    <p class="kicker">Navegación completa</p>
+    <h1 style="font-size:clamp(1.9rem,3.4vw,2.6rem);margin-top:0.4rem;">Mapa del sitio</h1>
+    <p class="muted" style="margin-top:0.35rem;">Acceso directo a todas las secciones de Ramón del Pozo Kids Records.</p>
+
+    <div class="sitemap-grid">
+      <section class="sitemap-card">
+        <h2 style="font-size:1.35rem;">Explora la web</h2>
         <ul>
-          <li><a href="index.html#numeros">Números</a></li>
-          <li><a href="index.html#cuerpo">Partes del cuerpo</a></li>
-          <li><a href="index.html#dias">Días de la semana</a></li>
-          <li><a href="index.html#letras">Abecedario</a></li>
-          <li><a href="index.html#colores">Colores</a></li>
-          <li><a href="index.html#formas">Formas</a></li>
-          <li><a href="index.html#navidad">Navidad</a></li>
-          <li><a href="index.html#animales-mar">Fondo del mar</a></li>
-          <li><a href="index.html#animales">Animales</a></li>
+          <li><a href="index.html#inicio">Inicio</a></li>
+          <li><a href="index.html#estrenos">Próximos estrenos en YouTube</a></li>
+          <li><a href="index.html#youtube">Últimos vídeos publicados</a></li>
+          <li><a href="index.html#destacados">Canciones y recopilaciones destacadas</a></li>
+          <li><a href="index.html#catalogo">Catálogo de vídeos completos</a></li>
+          <li><a href="index.html#shorts">Shorts musicales</a></li>
+          <li><a href="index.html#sello">El sello y las 12 listas temáticas</a></li>
+          <li><a href="index.html#personajes">Personajes: Leo, Luna, Toby y Bombo</a></li>
+          <li><a href="index.html#aprender">Aprender cantando (10 bloques educativos)</a></li>
+          <li><a href="index.html#libros">Libros y cuadernos para colorear</a></li>
+          <li><a href="index.html#galeria">Galería visual</a></li>
         </ul>
-      </li>
-      <li><a href="index.html#libros">Libros y materiales</a></li>
-      <li><a href="index.html#galeria">Galería</a></li>
-    </ul>
-    <h2>Información para familias</h2>
-    <ul class="list-clean">
-      <li><a href="index.html#padres">Espacio para padres y tutores</a></li>
-      <li><a href="index.html#contacto">Contacto</a></li>
-      <li><a href="privacidad.html">Política de privacidad</a></li>
-      <li><a href="terminos.html">Términos de uso</a></li>
-    </ul>
-    <p><a href="https://www.youtube.com/@RamonDelPozoKids" target="_blank" rel="noopener noreferrer">Canal de YouTube de Ramón del Pozo Kids</a></p>
+      </section>
+
+      <section class="sitemap-card">
+        <h2 style="font-size:1.35rem;">Información para familias</h2>
+        <ul>
+          <li><a href="index.html#familias">Espacio para padres, tutores y educadores</a></li>
+          <li><a href="index.html#contacto-padres">Formulario de contacto (solo adultos)</a></li>
+          <li><a href="privacidad.html">Política de privacidad</a></li>
+          <li><a href="terminos.html">Términos de uso</a></li>
+          <li><a href="https://www.youtube.com/@RamonDelPozoKids" target="_blank" rel="noopener noreferrer">Canal de YouTube (@RamonDelPozoKids) ↗</a></li>
+        </ul>
+      </section>
+    </div>
   </main>
+
+  <footer class="site-footer">
+    <div class="wrap foot-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+      <span>© 2026 Ramón del Pozo Kids · Ramón del Pozo Kids Records.</span>
+      <span><a href="index.html">Inicio</a> · <a href="privacidad.html">Privacidad</a> · <a href="terminos.html">Términos de uso</a></span>
+    </div>
+  </footer>
 </body>
 </html>

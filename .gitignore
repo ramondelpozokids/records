@@ -6,3 +6,9 @@ Thumbs.db
 .env.*
 **/youtube-oauth*.json
 **/client_secret*.json
+calendario/
+marca/*.py
+admin-estrenos.html
+sincronizar_youtube_web.py
+LEEME_PREVIEW.md
+PLAN_CUTOVER_RECORDS_PUBLISH.md
