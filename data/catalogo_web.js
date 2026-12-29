@@ -6,14 +6,14 @@ window.RDPK_CATALOGO_WEB = {
     "url": "https://www.youtube.com/@RamonDelPozoKids",
     "zonaHoraria": "Europe/Madrid"
   },
-  "fuenteSnapshot": "2026-12-28T20:46:45Z",
+  "fuenteSnapshot": "2026-12-29T12:47:05Z",
   "notaDatos": "Generado localmente mediante YouTube Data API v3 (OAuth solo lectura). Vídeos privados sin fecha futura excluidos.",
   "estadisticasSnapshot": {
-    "fecha": "2026-12-28T20:46:45Z",
-    "vistasTotales": 7818,
+    "fecha": "2026-12-29T12:47:05Z",
+    "vistasTotales": 7821,
     "suscriptores": 22,
     "videosPublicos": 41,
-    "proximosEstrenosVerificados": 9,
+    "proximosEstrenosVerificados": 10,
     "playlistsOficiales": 12
   },
   "destacados": [
@@ -37,7 +37,7 @@ window.RDPK_CATALOGO_WEB = {
       "views": 0,
       "ytUrl": "https://www.youtube.com/watch?v=Oi1fgcFpsW0",
       "thumbLocal": null,
-      "thumbYoutube": "https://i9.ytimg.com/vi/Oi1fgcFpsW0/hqdefault.jpg?sqp=CMyUy9kG&rs=AOn4CLCWqd8bABzFkkLe1QFq8pCrNVtMeA",
+      "thumbYoutube": "https://i9.ytimg.com/vi/Oi1fgcFpsW0/hqdefault.jpg?sqp=CMzWztkG&rs=AOn4CLA17pRPSf8NayMEqS5CHMeW3Ht76Q",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -53,7 +53,7 @@ window.RDPK_CATALOGO_WEB = {
       "views": 0,
       "ytUrl": "https://www.youtube.com/watch?v=Q5hj1xCzsN8",
       "thumbLocal": "img/piezas/feliz-ano-nuevo.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/Q5hj1xCzsN8/hqdefault.jpg?sqp=CMyUy9kG&rs=AOn4CLCOmdTCom505WdkujkKrFf6FIlqlQ",
+      "thumbYoutube": "https://i9.ytimg.com/vi/Q5hj1xCzsN8/hqdefault.jpg?sqp=CMzWztkG&rs=AOn4CLA-Lfmh4y1AmNWGBL-pUg8_7ZRJOw",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -69,7 +69,7 @@ window.RDPK_CATALOGO_WEB = {
       "views": 1,
       "ytUrl": "https://www.youtube.com/watch?v=hR4UpFJPw5E",
       "thumbLocal": "img/piezas/ya-vienen-reyes.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/hR4UpFJPw5E/hqdefault.jpg?sqp=CMyUy9kG&rs=AOn4CLAEoeyW51YdCPhSiA9lgPQ_-b19Og",
+      "thumbYoutube": "https://i9.ytimg.com/vi/hR4UpFJPw5E/hqdefault.jpg?sqp=CMzWztkG&rs=AOn4CLDwQbpaDf9KyR1yTNX5I1W8XZIXYA",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -85,7 +85,7 @@ window.RDPK_CATALOGO_WEB = {
       "views": 1,
       "ytUrl": "https://www.youtube.com/watch?v=F8tezrcpenc",
       "thumbLocal": "img/piezas/noche-magica-reyes.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/F8tezrcpenc/hqdefault.jpg?sqp=CMyUy9kG&rs=AOn4CLDpL2rN7vp4U3mhJS_KEEyAL0CtcA",
+      "thumbYoutube": "https://i9.ytimg.com/vi/F8tezrcpenc/hqdefault.jpg?sqp=CMzWztkG&rs=AOn4CLCRfKzMMxVQWj9EJ2dw1m2OBEvaRw",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -101,7 +101,7 @@ window.RDPK_CATALOGO_WEB = {
       "views": 0,
       "ytUrl": "https://www.youtube.com/watch?v=DCewUyYllfY",
       "thumbLocal": null,
-      "thumbYoutube": "https://i9.ytimg.com/vi/DCewUyYllfY/hqdefault.jpg?sqp=CMyUy9kG&rs=AOn4CLBG5vl_dbHoLiLu_IKCB_rYHfTsnw",
+      "thumbYoutube": "https://i9.ytimg.com/vi/DCewUyYllfY/hqdefault.jpg?sqp=CMzWztkG&rs=AOn4CLAeS_k8wQdML1Ov1LstIyuw6jDilA",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -117,7 +117,7 @@ window.RDPK_CATALOGO_WEB = {
       "views": 1,
       "ytUrl": "https://www.youtube.com/watch?v=kocGcIyiwRY",
       "thumbLocal": "img/piezas/aventura-nieve-hd.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/kocGcIyiwRY/hqdefault.jpg?sqp=CMyUy9kG&rs=AOn4CLAgXwlZqbJ3U8LHzo35bbVoxwlcQA",
+      "thumbYoutube": "https://i9.ytimg.com/vi/kocGcIyiwRY/hqdefault.jpg?sqp=CMzWztkG&rs=AOn4CLAOfi6vM_RMi0keQABgKWGB6KrVLg",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -133,7 +133,7 @@ window.RDPK_CATALOGO_WEB = {
       "views": 0,
       "ytUrl": "https://www.youtube.com/watch?v=Yuo0ks7eEAE",
       "thumbLocal": "img/piezas/clima-hd.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/Yuo0ks7eEAE/hqdefault.jpg?sqp=CMyUy9kG&rs=AOn4CLDvRDaEOmw94c3RZIfYVTKD2knzDQ",
+      "thumbYoutube": "https://i9.ytimg.com/vi/Yuo0ks7eEAE/hqdefault.jpg?sqp=CMzWztkG&rs=AOn4CLBYY670CCOMQ5-V5MinYyIpxhviKw",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -149,7 +149,7 @@ window.RDPK_CATALOGO_WEB = {
       "views": 1,
       "ytUrl": "https://www.youtube.com/watch?v=59E8-t6Jg9E",
       "thumbLocal": null,
-      "thumbYoutube": "https://i9.ytimg.com/vi/59E8-t6Jg9E/hqdefault.jpg?sqp=CMyUy9kG&rs=AOn4CLBaaStgxFKrvdud_-aP6rDjZhrr1A",
+      "thumbYoutube": "https://i9.ytimg.com/vi/59E8-t6Jg9E/hqdefault.jpg?sqp=CMzWztkG&rs=AOn4CLBFpEepBfhCiqJMGKEclr1uRKKgNQ",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -165,7 +165,23 @@ window.RDPK_CATALOGO_WEB = {
       "views": 0,
       "ytUrl": "https://www.youtube.com/watch?v=1EPOKWs34Kg",
       "thumbLocal": null,
-      "thumbYoutube": "https://i9.ytimg.com/vi/1EPOKWs34Kg/hqdefault.jpg?sqp=CMyUy9kG&rs=AOn4CLDeIsWLWkDudHklsM7wALdu5ybRNg",
+      "thumbYoutube": "https://i9.ytimg.com/vi/1EPOKWs34Kg/hqdefault.jpg?sqp=CMzWztkG&rs=AOn4CLDYr2bTjme_wSIY89oDq-hKUevmng",
+      "estadoEstreno": "programado",
+      "autorizadoWeb": true
+    },
+    {
+      "id": "q5b64nA1eGY",
+      "titulo": "El Tren de los Sueños Perdidos 🚂✨ Cuento para dormir en español",
+      "tituloYoutube": "El Tren de los Sueños Perdidos 🚂✨ Cuento para dormir en español",
+      "descripcion": "🚂✨ El Tren de los Sueños Perdidos | Un cuento infantil para antes de dormir",
+      "publishAt": "2027-01-17T07:00:00Z",
+      "durationSec": 136,
+      "shorts": false,
+      "categoria": "cancion",
+      "views": 0,
+      "ytUrl": "https://www.youtube.com/watch?v=q5b64nA1eGY",
+      "thumbLocal": null,
+      "thumbYoutube": "https://i9.ytimg.com/vi/q5b64nA1eGY/hqdefault.jpg?sqp=CMzWztkG&rs=AOn4CLBLgWntyNDkgsXpFsXpUxabf-G5-A",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     }
@@ -656,7 +672,7 @@ window.RDPK_CATALOGO_WEB = {
       "durationSec": 157,
       "shorts": false,
       "categoria": "aprender",
-      "views": 2391,
+      "views": 2394,
       "ytUrl": "https://www.youtube.com/watch?v=3zSWV_DUxSw",
       "thumbLocal": "img/piezas/numeros.webp",
       "thumbYoutube": "https://i.ytimg.com/vi/3zSWV_DUxSw/hqdefault.jpg"
