@@ -6,10 +6,10 @@
     "url": "https://www.youtube.com/@RamonDelPozoKids",
     "zonaHoraria": "Europe/Madrid"
   },
-  "fuenteSnapshot": "2026-12-30T17:25:59Z",
+  "fuenteSnapshot": "2026-12-30T17:42:41Z",
   "notaDatos": "Generado localmente mediante YouTube Data API v3 (OAuth solo lectura). Vídeos privados sin fecha futura excluidos.",
   "estadisticasSnapshot": {
-    "fecha": "2026-12-30T17:25:59Z",
+    "fecha": "2026-12-30T17:42:41Z",
     "vistasTotales": 7828,
     "suscriptores": 22,
     "videosPublicos": 41,
@@ -37,7 +37,7 @@
       "views": 0,
       "ytUrl": "https://www.youtube.com/watch?v=Oi1fgcFpsW0",
       "thumbLocal": null,
-      "thumbYoutube": "https://i9.ytimg.com/vi/Oi1fgcFpsW0/hqdefault.jpg?sqp=COz81NkG&rs=AOn4CLD40wQKpOsw-HszapCIwqpaw67bLA",
+      "thumbYoutube": "https://i9.ytimg.com/vi/Oi1fgcFpsW0/hqdefault.jpg?sqp=CPCD1dkG&rs=AOn4CLD1BPNtsc8fwXnWvk4VvlPqbPuRlw",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -53,7 +53,7 @@
       "views": 0,
       "ytUrl": "https://www.youtube.com/watch?v=Q5hj1xCzsN8",
       "thumbLocal": "img/piezas/feliz-ano-nuevo.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/Q5hj1xCzsN8/hqdefault.jpg?sqp=COz81NkG&rs=AOn4CLCl6GgcVkbQY7Zr0WT7AtCOwmrHcw",
+      "thumbYoutube": "https://i9.ytimg.com/vi/Q5hj1xCzsN8/hqdefault.jpg?sqp=CPCD1dkG&rs=AOn4CLAhSRJhp6nCF65voFAfsuaPeZfFOg",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -69,7 +69,7 @@
       "views": 1,
       "ytUrl": "https://www.youtube.com/watch?v=hR4UpFJPw5E",
       "thumbLocal": "img/piezas/ya-vienen-reyes.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/hR4UpFJPw5E/hqdefault.jpg?sqp=COz81NkG&rs=AOn4CLBaGNNIlDNsTBrvN5fQTGbuyoGvUQ",
+      "thumbYoutube": "https://i9.ytimg.com/vi/hR4UpFJPw5E/hqdefault.jpg?sqp=CPCD1dkG&rs=AOn4CLCY4f085ay1j8rnsLtzfQMDD3Lnrg",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -85,7 +85,7 @@
       "views": 1,
       "ytUrl": "https://www.youtube.com/watch?v=F8tezrcpenc",
       "thumbLocal": "img/piezas/noche-magica-reyes.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/F8tezrcpenc/hqdefault.jpg?sqp=COz81NkG&rs=AOn4CLD5FHedaYx3VF9qP7qUAyIVgtxO9A",
+      "thumbYoutube": "https://i9.ytimg.com/vi/F8tezrcpenc/hqdefault.jpg?sqp=CPCD1dkG&rs=AOn4CLCgIYSSqqZYXRiyp-FtZK4PA8QKuw",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -101,7 +101,7 @@
       "views": 0,
       "ytUrl": "https://www.youtube.com/watch?v=DCewUyYllfY",
       "thumbLocal": null,
-      "thumbYoutube": "https://i9.ytimg.com/vi/DCewUyYllfY/hqdefault.jpg?sqp=COz81NkG&rs=AOn4CLBm5xwAb7rMG5wPTrtBe7WAPubpzA",
+      "thumbYoutube": "https://i9.ytimg.com/vi/DCewUyYllfY/hqdefault.jpg?sqp=CPCD1dkG&rs=AOn4CLBFOPGOHSE08DeQKHhkIDf1pzBUuw",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -117,7 +117,7 @@
       "views": 1,
       "ytUrl": "https://www.youtube.com/watch?v=kocGcIyiwRY",
       "thumbLocal": "img/piezas/aventura-nieve-hd.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/kocGcIyiwRY/hqdefault.jpg?sqp=COz81NkG&rs=AOn4CLAAppban9tdStkw40ChQmmF4t-RGA",
+      "thumbYoutube": "https://i9.ytimg.com/vi/kocGcIyiwRY/hqdefault.jpg?sqp=CPCD1dkG&rs=AOn4CLCVbKTTVdeqNXFOyCmJUPXyHABphA",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -133,7 +133,7 @@
       "views": 0,
       "ytUrl": "https://www.youtube.com/watch?v=Yuo0ks7eEAE",
       "thumbLocal": "img/piezas/clima-hd.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/Yuo0ks7eEAE/hqdefault.jpg?sqp=COz81NkG&rs=AOn4CLBPe1DNFz46jNTman_daZGOAAyaIw",
+      "thumbYoutube": "https://i9.ytimg.com/vi/Yuo0ks7eEAE/hqdefault.jpg?sqp=CPCD1dkG&rs=AOn4CLAkZHX0OiqY3ymwgpi1zevWpmUYwQ",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -149,7 +149,7 @@
       "views": 2,
       "ytUrl": "https://www.youtube.com/watch?v=59E8-t6Jg9E",
       "thumbLocal": null,
-      "thumbYoutube": "https://i9.ytimg.com/vi/59E8-t6Jg9E/hqdefault.jpg?sqp=COz81NkG&rs=AOn4CLCN6vW51Fg8wpAMTtjiIyVFQpeAOg",
+      "thumbYoutube": "https://i9.ytimg.com/vi/59E8-t6Jg9E/hqdefault.jpg?sqp=CPCD1dkG&rs=AOn4CLA2tOFgYyFjFn98ovkgwFOnIQlM8w",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -165,7 +165,7 @@
       "views": 0,
       "ytUrl": "https://www.youtube.com/watch?v=1EPOKWs34Kg",
       "thumbLocal": null,
-      "thumbYoutube": "https://i9.ytimg.com/vi/1EPOKWs34Kg/hqdefault.jpg?sqp=COz81NkG&rs=AOn4CLCclcOGE28Xlmz5Re8YTOzz6t9ruA",
+      "thumbYoutube": "https://i9.ytimg.com/vi/1EPOKWs34Kg/hqdefault.jpg?sqp=CPCD1dkG&rs=AOn4CLDGFnf-8CZkTeF8xWoF4g3bq7Q0aA",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -181,7 +181,7 @@
       "views": 1,
       "ytUrl": "https://www.youtube.com/watch?v=W3r5z_utUAo",
       "thumbLocal": null,
-      "thumbYoutube": "https://i9.ytimg.com/vi/W3r5z_utUAo/hqdefault.jpg?sqp=COz81NkG&rs=AOn4CLDxbWxj3lb6LOUbyZlcoP9wYdeE4Q",
+      "thumbYoutube": "https://i9.ytimg.com/vi/W3r5z_utUAo/hqdefault.jpg?sqp=CPCD1dkG&rs=AOn4CLA21HbGeHBuPtybz0Xar3_yhQ5ZHQ",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -197,7 +197,7 @@
       "views": 0,
       "ytUrl": "https://www.youtube.com/watch?v=q5b64nA1eGY",
       "thumbLocal": null,
-      "thumbYoutube": "https://i9.ytimg.com/vi/q5b64nA1eGY/hqdefault.jpg?sqp=COz81NkG&rs=AOn4CLAeqeY7jEX2GhaJw30N_SRir2G9AA",
+      "thumbYoutube": "https://i9.ytimg.com/vi/q5b64nA1eGY/hqdefault.jpg?sqp=CPCD1dkG&rs=AOn4CLDSZ78FUEeWLzqY4TmE0zJ0jaqwDw",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -210,10 +210,10 @@
       "durationSec": 115,
       "shorts": false,
       "categoria": "cancion",
-      "views": 0,
+      "views": 2,
       "ytUrl": "https://www.youtube.com/watch?v=EFMimLWlbBU",
       "thumbLocal": "img/piezas/animales-salvajes.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/EFMimLWlbBU/hqdefault.jpg?sqp=COz81NkG&rs=AOn4CLDlgHpjcAWMu_3WU8l40ZNkYopAXg",
+      "thumbYoutube": "https://i9.ytimg.com/vi/EFMimLWlbBU/hqdefault.jpg?sqp=CPCD1dkG&rs=AOn4CLC1vSIR_jsvfAkn_lxwPg7eU3W7Rw",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -228,8 +228,8 @@
       "categoria": "short",
       "views": 0,
       "ytUrl": "https://www.youtube.com/watch?v=aYvQGqsa6Gw",
-      "thumbLocal": null,
-      "thumbYoutube": "https://i9.ytimg.com/vi/aYvQGqsa6Gw/hqdefault.jpg?sqp=COz81NkG&rs=AOn4CLCGiL4EyVKvKCsaYV3eOuvK3u7DYQ",
+      "thumbLocal": "img/piezas/animales-salvajes-short.webp",
+      "thumbYoutube": "https://i9.ytimg.com/vi/aYvQGqsa6Gw/hqdefault.jpg?sqp=CPCD1dkG&rs=AOn4CLBK1b9IVRsKUa4Zerg4YFLno1n_gw",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     }
