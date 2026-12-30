@@ -6,14 +6,14 @@
     "url": "https://www.youtube.com/@RamonDelPozoKids",
     "zonaHoraria": "Europe/Madrid"
   },
-  "fuenteSnapshot": "2026-12-30T10:18:40Z",
+  "fuenteSnapshot": "2026-12-30T17:25:59Z",
   "notaDatos": "Generado localmente mediante YouTube Data API v3 (OAuth solo lectura). Vídeos privados sin fecha futura excluidos.",
   "estadisticasSnapshot": {
-    "fecha": "2026-12-30T10:18:40Z",
-    "vistasTotales": 7825,
+    "fecha": "2026-12-30T17:25:59Z",
+    "vistasTotales": 7828,
     "suscriptores": 22,
     "videosPublicos": 41,
-    "proximosEstrenosVerificados": 11,
+    "proximosEstrenosVerificados": 13,
     "playlistsOficiales": 12
   },
   "destacados": [
@@ -37,7 +37,7 @@
       "views": 0,
       "ytUrl": "https://www.youtube.com/watch?v=Oi1fgcFpsW0",
       "thumbLocal": null,
-      "thumbYoutube": "https://i9.ytimg.com/vi/Oi1fgcFpsW0/hqdefault.jpg?sqp=CKSz09kG&rs=AOn4CLB5GMZHHyEMME33XuUP2Fs-xMAgEw",
+      "thumbYoutube": "https://i9.ytimg.com/vi/Oi1fgcFpsW0/hqdefault.jpg?sqp=COz81NkG&rs=AOn4CLD40wQKpOsw-HszapCIwqpaw67bLA",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -53,7 +53,7 @@
       "views": 0,
       "ytUrl": "https://www.youtube.com/watch?v=Q5hj1xCzsN8",
       "thumbLocal": "img/piezas/feliz-ano-nuevo.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/Q5hj1xCzsN8/hqdefault.jpg?sqp=CKSz09kG&rs=AOn4CLAGwLAvseutx9Vc2cOYYN8p0i5utQ",
+      "thumbYoutube": "https://i9.ytimg.com/vi/Q5hj1xCzsN8/hqdefault.jpg?sqp=COz81NkG&rs=AOn4CLCl6GgcVkbQY7Zr0WT7AtCOwmrHcw",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -69,7 +69,7 @@
       "views": 1,
       "ytUrl": "https://www.youtube.com/watch?v=hR4UpFJPw5E",
       "thumbLocal": "img/piezas/ya-vienen-reyes.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/hR4UpFJPw5E/hqdefault.jpg?sqp=CKSz09kG&rs=AOn4CLC20E8m82YII2UnulAq88bcGGzM-w",
+      "thumbYoutube": "https://i9.ytimg.com/vi/hR4UpFJPw5E/hqdefault.jpg?sqp=COz81NkG&rs=AOn4CLBaGNNIlDNsTBrvN5fQTGbuyoGvUQ",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -85,7 +85,7 @@
       "views": 1,
       "ytUrl": "https://www.youtube.com/watch?v=F8tezrcpenc",
       "thumbLocal": "img/piezas/noche-magica-reyes.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/F8tezrcpenc/hqdefault.jpg?sqp=CKSz09kG&rs=AOn4CLAPVv3eNbmq--hpYv4jw6UXLHedrQ",
+      "thumbYoutube": "https://i9.ytimg.com/vi/F8tezrcpenc/hqdefault.jpg?sqp=COz81NkG&rs=AOn4CLD5FHedaYx3VF9qP7qUAyIVgtxO9A",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -101,7 +101,7 @@
       "views": 0,
       "ytUrl": "https://www.youtube.com/watch?v=DCewUyYllfY",
       "thumbLocal": null,
-      "thumbYoutube": "https://i9.ytimg.com/vi/DCewUyYllfY/hqdefault.jpg?sqp=CKSz09kG&rs=AOn4CLCQ6R-HSNruZQ3HIdK5ghJNZIWFGA",
+      "thumbYoutube": "https://i9.ytimg.com/vi/DCewUyYllfY/hqdefault.jpg?sqp=COz81NkG&rs=AOn4CLBm5xwAb7rMG5wPTrtBe7WAPubpzA",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -117,7 +117,7 @@
       "views": 1,
       "ytUrl": "https://www.youtube.com/watch?v=kocGcIyiwRY",
       "thumbLocal": "img/piezas/aventura-nieve-hd.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/kocGcIyiwRY/hqdefault.jpg?sqp=CKSz09kG&rs=AOn4CLBVQeMpSUaqj38VuR7w_Ls20ZyHXg",
+      "thumbYoutube": "https://i9.ytimg.com/vi/kocGcIyiwRY/hqdefault.jpg?sqp=COz81NkG&rs=AOn4CLAAppban9tdStkw40ChQmmF4t-RGA",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -133,7 +133,7 @@
       "views": 0,
       "ytUrl": "https://www.youtube.com/watch?v=Yuo0ks7eEAE",
       "thumbLocal": "img/piezas/clima-hd.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/Yuo0ks7eEAE/hqdefault.jpg?sqp=CKSz09kG&rs=AOn4CLAnEIWQJIKXzhxiHETCaRLG3wUrwA",
+      "thumbYoutube": "https://i9.ytimg.com/vi/Yuo0ks7eEAE/hqdefault.jpg?sqp=COz81NkG&rs=AOn4CLBPe1DNFz46jNTman_daZGOAAyaIw",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -149,7 +149,7 @@
       "views": 2,
       "ytUrl": "https://www.youtube.com/watch?v=59E8-t6Jg9E",
       "thumbLocal": null,
-      "thumbYoutube": "https://i9.ytimg.com/vi/59E8-t6Jg9E/hqdefault.jpg?sqp=CKSz09kG&rs=AOn4CLCkN4rw0PtBVUtmDCt4CqHTj6UKJQ",
+      "thumbYoutube": "https://i9.ytimg.com/vi/59E8-t6Jg9E/hqdefault.jpg?sqp=COz81NkG&rs=AOn4CLCN6vW51Fg8wpAMTtjiIyVFQpeAOg",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -165,7 +165,7 @@
       "views": 0,
       "ytUrl": "https://www.youtube.com/watch?v=1EPOKWs34Kg",
       "thumbLocal": null,
-      "thumbYoutube": "https://i9.ytimg.com/vi/1EPOKWs34Kg/hqdefault.jpg?sqp=CKSz09kG&rs=AOn4CLC9IJZWdS7LczrrLe4tN7t7nZtg3Q",
+      "thumbYoutube": "https://i9.ytimg.com/vi/1EPOKWs34Kg/hqdefault.jpg?sqp=COz81NkG&rs=AOn4CLCclcOGE28Xlmz5Re8YTOzz6t9ruA",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -181,7 +181,7 @@
       "views": 1,
       "ytUrl": "https://www.youtube.com/watch?v=W3r5z_utUAo",
       "thumbLocal": null,
-      "thumbYoutube": "https://i9.ytimg.com/vi/W3r5z_utUAo/hqdefault.jpg?sqp=CKSz09kG&rs=AOn4CLC4s16ShsQNLFVHlgGQt_GlfoPqIw",
+      "thumbYoutube": "https://i9.ytimg.com/vi/W3r5z_utUAo/hqdefault.jpg?sqp=COz81NkG&rs=AOn4CLDxbWxj3lb6LOUbyZlcoP9wYdeE4Q",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -197,7 +197,39 @@
       "views": 0,
       "ytUrl": "https://www.youtube.com/watch?v=q5b64nA1eGY",
       "thumbLocal": null,
-      "thumbYoutube": "https://i9.ytimg.com/vi/q5b64nA1eGY/hqdefault.jpg?sqp=CKSz09kG&rs=AOn4CLDikYnZ4MFH8Pnb5n-umGuRgpvmVw",
+      "thumbYoutube": "https://i9.ytimg.com/vi/q5b64nA1eGY/hqdefault.jpg?sqp=COz81NkG&rs=AOn4CLAeqeY7jEX2GhaJw30N_SRir2G9AA",
+      "estadoEstreno": "programado",
+      "autorizadoWeb": true
+    },
+    {
+      "id": "EFMimLWlbBU",
+      "titulo": "Los Animales Salvajes | Canción Infantil para Aprender los Animales | Ramón del Pozo Kids",
+      "tituloYoutube": "Los Animales Salvajes | Canción Infantil para Aprender los Animales | Ramón del Pozo Kids",
+      "descripcion": "¡Vamos a descubrir la jungla con Leo, Luna, Toby y Bombo! 🌿🦁🐘",
+      "publishAt": "2027-01-30T07:00:00Z",
+      "durationSec": 115,
+      "shorts": false,
+      "categoria": "cancion",
+      "views": 0,
+      "ytUrl": "https://www.youtube.com/watch?v=EFMimLWlbBU",
+      "thumbLocal": "img/piezas/animales-salvajes.webp",
+      "thumbYoutube": "https://i9.ytimg.com/vi/EFMimLWlbBU/hqdefault.jpg?sqp=COz81NkG&rs=AOn4CLDlgHpjcAWMu_3WU8l40ZNkYopAXg",
+      "estadoEstreno": "programado",
+      "autorizadoWeb": true
+    },
+    {
+      "id": "aYvQGqsa6Gw",
+      "titulo": "Los Animales Salvajes: León, Jirafa y Elefante #Shorts #CancionesInfantiles",
+      "tituloYoutube": "Los Animales Salvajes: León, Jirafa y Elefante #Shorts #CancionesInfantiles",
+      "descripcion": "🌿🦁 ¡Canta y baila con los animales salvajes junto a Leo, Luna, Toby y Bombo!",
+      "publishAt": "2027-01-31T07:00:00Z",
+      "durationSec": 32,
+      "shorts": true,
+      "categoria": "short",
+      "views": 0,
+      "ytUrl": "https://www.youtube.com/watch?v=aYvQGqsa6Gw",
+      "thumbLocal": null,
+      "thumbYoutube": "https://i9.ytimg.com/vi/aYvQGqsa6Gw/hqdefault.jpg?sqp=COz81NkG&rs=AOn4CLCGiL4EyVKvKCsaYV3eOuvK3u7DYQ",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     }
@@ -688,7 +720,7 @@
       "durationSec": 157,
       "shorts": false,
       "categoria": "aprender",
-      "views": 2395,
+      "views": 2396,
       "ytUrl": "https://www.youtube.com/watch?v=3zSWV_DUxSw",
       "thumbLocal": "img/piezas/numeros.webp",
       "thumbYoutube": "https://i.ytimg.com/vi/3zSWV_DUxSw/hqdefault.jpg"
