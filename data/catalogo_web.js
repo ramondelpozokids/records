@@ -6,23 +6,23 @@ window.RDPK_CATALOGO_WEB = {
     "url": "https://www.youtube.com/@RamonDelPozoKids",
     "zonaHoraria": "Europe/Madrid"
   },
-  "fuenteSnapshot": "2026-12-31T17:00:32Z",
+  "fuenteSnapshot": "2026-12-31T17:06:02Z",
   "notaDatos": "Generado localmente mediante YouTube Data API v3 (OAuth solo lectura). Vídeos privados sin fecha futura excluidos.",
   "estadisticasSnapshot": {
-    "fecha": "2026-12-31T17:00:32Z",
+    "fecha": "2026-12-31T17:06:02Z",
     "vistasTotales": 7859,
     "suscriptores": 22,
     "videosPublicos": 42,
-    "proximosEstrenosVerificados": 13,
+    "proximosEstrenosVerificados": 14,
     "playlistsOficiales": 12
   },
   "destacados": [
     "3zSWV_DUxSw",
+    "3zSWV_DUxSw",
     "KqDFJlObFqw",
     "DsB8rF-RKWw",
     "PrF-ri52nro",
-    "zsBDR0P978s",
-    "lRkMl88gdis"
+    "zsBDR0P978s"
   ],
   "proximosEstrenos": [
     {
@@ -37,7 +37,7 @@ window.RDPK_CATALOGO_WEB = {
       "views": 0,
       "ytUrl": "https://www.youtube.com/watch?v=Q5hj1xCzsN8",
       "thumbLocal": "img/piezas/feliz-ano-nuevo.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/Q5hj1xCzsN8/hqdefault.jpg?sqp=CJCU2tkG&rs=AOn4CLA3nCIjl6PuNPuLRL2tPVAAbrdFRA",
+      "thumbYoutube": "https://i9.ytimg.com/vi/Q5hj1xCzsN8/hqdefault.jpg?sqp=CLyW2tkG&rs=AOn4CLCmBEabrcecXFzmDWXM7rW43ed0dg",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -53,7 +53,7 @@ window.RDPK_CATALOGO_WEB = {
       "views": 1,
       "ytUrl": "https://www.youtube.com/watch?v=hR4UpFJPw5E",
       "thumbLocal": "img/piezas/ya-vienen-reyes.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/hR4UpFJPw5E/hqdefault.jpg?sqp=CJCU2tkG&rs=AOn4CLDnC2F8I_Yev8l0bGhpVLfwqg8aWQ",
+      "thumbYoutube": "https://i9.ytimg.com/vi/hR4UpFJPw5E/hqdefault.jpg?sqp=CLyW2tkG&rs=AOn4CLAh1s6RWjbl0YeStJk5O4o0KSGbAA",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -69,7 +69,7 @@ window.RDPK_CATALOGO_WEB = {
       "views": 1,
       "ytUrl": "https://www.youtube.com/watch?v=F8tezrcpenc",
       "thumbLocal": "img/piezas/noche-magica-reyes.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/F8tezrcpenc/hqdefault.jpg?sqp=CJCU2tkG&rs=AOn4CLCA4d6VNNka_Ii8DvmnAQX_oRBeTw",
+      "thumbYoutube": "https://i9.ytimg.com/vi/F8tezrcpenc/hqdefault.jpg?sqp=CLyW2tkG&rs=AOn4CLA7OWkRZZ3c9rUJV_am1eAL-Y5EmA",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -85,7 +85,7 @@ window.RDPK_CATALOGO_WEB = {
       "views": 0,
       "ytUrl": "https://www.youtube.com/watch?v=DCewUyYllfY",
       "thumbLocal": null,
-      "thumbYoutube": "https://i9.ytimg.com/vi/DCewUyYllfY/hqdefault.jpg?sqp=CJCU2tkG&rs=AOn4CLDIhK7Aa6a4OCg7sHfU6jI2CdiNzg",
+      "thumbYoutube": "https://i9.ytimg.com/vi/DCewUyYllfY/hqdefault.jpg?sqp=CLyW2tkG&rs=AOn4CLAHfKy68eJXRxU6UU9DmTurEa249w",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -101,7 +101,7 @@ window.RDPK_CATALOGO_WEB = {
       "views": 1,
       "ytUrl": "https://www.youtube.com/watch?v=kocGcIyiwRY",
       "thumbLocal": "img/piezas/aventura-nieve-hd.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/kocGcIyiwRY/hqdefault.jpg?sqp=CJCU2tkG&rs=AOn4CLBV_xnjIVZLKTx7tGnuRq8JBlx86g",
+      "thumbYoutube": "https://i9.ytimg.com/vi/kocGcIyiwRY/hqdefault.jpg?sqp=CLyW2tkG&rs=AOn4CLA4xN6ZvKGnLbxxqnRSJ1t43Nz88g",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -117,7 +117,7 @@ window.RDPK_CATALOGO_WEB = {
       "views": 0,
       "ytUrl": "https://www.youtube.com/watch?v=Yuo0ks7eEAE",
       "thumbLocal": "img/piezas/clima-hd.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/Yuo0ks7eEAE/hqdefault.jpg?sqp=CJCU2tkG&rs=AOn4CLCFvPbdLvMqyPgaLZFeQOK79-b3Bg",
+      "thumbYoutube": "https://i9.ytimg.com/vi/Yuo0ks7eEAE/hqdefault.jpg?sqp=CLyW2tkG&rs=AOn4CLAhREPJUhpfKloF4_0HIJIDj251mg",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -133,7 +133,7 @@ window.RDPK_CATALOGO_WEB = {
       "views": 2,
       "ytUrl": "https://www.youtube.com/watch?v=59E8-t6Jg9E",
       "thumbLocal": null,
-      "thumbYoutube": "https://i9.ytimg.com/vi/59E8-t6Jg9E/hqdefault.jpg?sqp=CJCU2tkG&rs=AOn4CLBbKmo-5nA2_SSW5qdpwzNgxKhbQQ",
+      "thumbYoutube": "https://i9.ytimg.com/vi/59E8-t6Jg9E/hqdefault.jpg?sqp=CLyW2tkG&rs=AOn4CLD9tUXUdYhwMIhB04_wfn601RGfAg",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -149,7 +149,7 @@ window.RDPK_CATALOGO_WEB = {
       "views": 0,
       "ytUrl": "https://www.youtube.com/watch?v=1EPOKWs34Kg",
       "thumbLocal": null,
-      "thumbYoutube": "https://i9.ytimg.com/vi/1EPOKWs34Kg/hqdefault.jpg?sqp=CJCU2tkG&rs=AOn4CLANmpmNgLCurEI8iQDuIvxPxjDRiQ",
+      "thumbYoutube": "https://i9.ytimg.com/vi/1EPOKWs34Kg/hqdefault.jpg?sqp=CLyW2tkG&rs=AOn4CLAM1dnjxKSkcldJeo803bqbv5f1Rw",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -165,7 +165,7 @@ window.RDPK_CATALOGO_WEB = {
       "views": 1,
       "ytUrl": "https://www.youtube.com/watch?v=W3r5z_utUAo",
       "thumbLocal": null,
-      "thumbYoutube": "https://i9.ytimg.com/vi/W3r5z_utUAo/hqdefault.jpg?sqp=CJCU2tkG&rs=AOn4CLC3hKqK7B5HcvhtRk01kFe03F6z5Q",
+      "thumbYoutube": "https://i9.ytimg.com/vi/W3r5z_utUAo/hqdefault.jpg?sqp=CLyW2tkG&rs=AOn4CLA2KAnx0A23Nb1jsrnvwsp2_3puXQ",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -181,7 +181,7 @@ window.RDPK_CATALOGO_WEB = {
       "views": 0,
       "ytUrl": "https://www.youtube.com/watch?v=q5b64nA1eGY",
       "thumbLocal": null,
-      "thumbYoutube": "https://i9.ytimg.com/vi/q5b64nA1eGY/hqdefault.jpg?sqp=CJCU2tkG&rs=AOn4CLDBKZyiUT2DumkDvrcbSEJPVDOi7A",
+      "thumbYoutube": "https://i9.ytimg.com/vi/q5b64nA1eGY/hqdefault.jpg?sqp=CLyW2tkG&rs=AOn4CLDHcF7_Y03HzYfl7ThDOjBPmSAnVw",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -197,7 +197,7 @@ window.RDPK_CATALOGO_WEB = {
       "views": 2,
       "ytUrl": "https://www.youtube.com/watch?v=EFMimLWlbBU",
       "thumbLocal": "img/piezas/animales-salvajes.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/EFMimLWlbBU/hqdefault.jpg?sqp=CJCU2tkG&rs=AOn4CLDvIUgpxQKG-9hqibCcnzED0ojHBQ",
+      "thumbYoutube": "https://i9.ytimg.com/vi/EFMimLWlbBU/hqdefault.jpg?sqp=CLyW2tkG&rs=AOn4CLB9zPqF86hVwEfD4r5j6JAt9GUFNQ",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -213,7 +213,7 @@ window.RDPK_CATALOGO_WEB = {
       "views": 0,
       "ytUrl": "https://www.youtube.com/watch?v=aYvQGqsa6Gw",
       "thumbLocal": "img/piezas/animales-salvajes-short.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/aYvQGqsa6Gw/hqdefault.jpg?sqp=CJCU2tkG&rs=AOn4CLBeyAUWZOS0xixfwb7Qoq_CGC3yHQ",
+      "thumbYoutube": "https://i9.ytimg.com/vi/aYvQGqsa6Gw/hqdefault.jpg?sqp=CLyW2tkG&rs=AOn4CLBpwNtI7N2NonboSgqtaKecZzfowg",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -229,7 +229,23 @@ window.RDPK_CATALOGO_WEB = {
       "views": 0,
       "ytUrl": "https://www.youtube.com/watch?v=WyHqzDEv_Kw",
       "thumbLocal": "img/piezas/adivina-animal-sonido.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/WyHqzDEv_Kw/hqdefault.jpg?sqp=CJCU2tkG&rs=AOn4CLCckzzWIGCOYbmniqh9mxJ0-qTJag",
+      "thumbYoutube": "https://i9.ytimg.com/vi/WyHqzDEv_Kw/hqdefault.jpg?sqp=CLyW2tkG&rs=AOn4CLDR0h79gVtMcf3TUaYP44UCuxjpcw",
+      "estadoEstreno": "programado",
+      "autorizadoWeb": true
+    },
+    {
+      "id": "TsI2V8Zjm2k",
+      "titulo": "¿Quién Suena? Adivina el Animal por su Sonido #Shorts #AnimalesParaNiños",
+      "tituloYoutube": "¿Quién Suena? Adivina el Animal por su Sonido #Shorts #AnimalesParaNiños",
+      "descripcion": "🐾🔊 ¿Sabes qué animal se esconde detrás de este sonido? Juega con Leo, Luna, Toby y Bombo.",
+      "publishAt": "2027-02-04T07:00:00Z",
+      "durationSec": 48,
+      "shorts": true,
+      "categoria": "short",
+      "views": 0,
+      "ytUrl": "https://www.youtube.com/watch?v=TsI2V8Zjm2k",
+      "thumbLocal": "img/piezas/adivina-animal-sonido-short.webp",
+      "thumbYoutube": "https://i9.ytimg.com/vi/TsI2V8Zjm2k/hqdefault.jpg?sqp=CLyW2tkG&rs=AOn4CLBBz2xEFqrMve-EXvG5zMquqXd5KA",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     }
@@ -244,7 +260,7 @@ window.RDPK_CATALOGO_WEB = {
       "durationSec": 16,
       "shorts": true,
       "categoria": "short",
-      "views": 41,
+      "views": 44,
       "ytUrl": "https://www.youtube.com/watch?v=Oi1fgcFpsW0",
       "thumbLocal": null,
       "thumbYoutube": "https://i.ytimg.com/vi/Oi1fgcFpsW0/hqdefault.jpg"
@@ -754,18 +770,18 @@ window.RDPK_CATALOGO_WEB = {
       "thumbYoutube": "https://i.ytimg.com/vi/3zSWV_DUxSw/hqdefault.jpg"
     },
     {
-      "id": "5CejMQh-X6Q",
-      "titulo": "Las ruedas del autobús #shorts #cancionesinfantiles",
-      "tituloYoutube": "Las ruedas del autobús #shorts #cancionesinfantiles",
-      "descripcion": "El autobús de la alegría. Las ruedas, las puertas y un paseo por la ciudad.",
-      "publishAt": "2026-11-16T09:35:21Z",
-      "durationSec": 58,
-      "shorts": true,
-      "categoria": "short",
-      "views": 11,
-      "ytUrl": "https://www.youtube.com/watch?v=5CejMQh-X6Q",
-      "thumbLocal": null,
-      "thumbYoutube": "https://i.ytimg.com/vi/5CejMQh-X6Q/hqdefault.jpg"
+      "id": "3zSWV_DUxSw",
+      "titulo": "Aprendemos los números | Canción del 1 al 10",
+      "tituloYoutube": "Aprendemos los números | Canción del 1 al 10",
+      "descripcion": "🔢 **¡APRENDEMOS LOS NÚMEROS DEL 1 AL 10! 🎵 | Canción Infantil Educativa**",
+      "publishAt": "2026-11-17T07:00:36Z",
+      "durationSec": 157,
+      "shorts": false,
+      "categoria": "aprender",
+      "views": 2396,
+      "ytUrl": "https://www.youtube.com/watch?v=3zSWV_DUxSw",
+      "thumbLocal": "img/piezas/numeros.webp",
+      "thumbYoutube": "https://i.ytimg.com/vi/3zSWV_DUxSw/hqdefault.jpg"
     },
     {
       "id": "2WnuTT1B518",
