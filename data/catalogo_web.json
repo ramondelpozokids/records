@@ -6,13 +6,13 @@
     "url": "https://www.youtube.com/@RamonDelPozoKids",
     "zonaHoraria": "Europe/Madrid"
   },
-  "fuenteSnapshot": "2026-12-30T17:42:41Z",
+  "fuenteSnapshot": "2026-12-31T17:00:32Z",
   "notaDatos": "Generado localmente mediante YouTube Data API v3 (OAuth solo lectura). Vídeos privados sin fecha futura excluidos.",
   "estadisticasSnapshot": {
-    "fecha": "2026-12-30T17:42:41Z",
-    "vistasTotales": 7828,
+    "fecha": "2026-12-31T17:00:32Z",
+    "vistasTotales": 7859,
     "suscriptores": 22,
-    "videosPublicos": 41,
+    "videosPublicos": 42,
     "proximosEstrenosVerificados": 13,
     "playlistsOficiales": 12
   },
@@ -26,22 +26,6 @@
   ],
   "proximosEstrenos": [
     {
-      "id": "Oi1fgcFpsW0",
-      "titulo": "¡Feliz Navidad y Próspero 2027! #Shorts #CancionesInfantiles",
-      "tituloYoutube": "¡Feliz Navidad y Próspero 2027! #Shorts #CancionesInfantiles",
-      "descripcion": "🎄✨ ¡La magia de la Navidad ya está aquí! ✨🎄",
-      "publishAt": "2026-12-30T22:45:00Z",
-      "durationSec": 16,
-      "shorts": true,
-      "categoria": "short",
-      "views": 0,
-      "ytUrl": "https://www.youtube.com/watch?v=Oi1fgcFpsW0",
-      "thumbLocal": null,
-      "thumbYoutube": "https://i9.ytimg.com/vi/Oi1fgcFpsW0/hqdefault.jpg?sqp=CPCD1dkG&rs=AOn4CLD1BPNtsc8fwXnWvk4VvlPqbPuRlw",
-      "estadoEstreno": "programado",
-      "autorizadoWeb": true
-    },
-    {
       "id": "Q5hj1xCzsN8",
       "titulo": "¡Feliz Año Nuevo! | Canción Infantil para Bailar en Familia | Leo, Luna, Toby y Bombo",
       "tituloYoutube": "¡Feliz Año Nuevo! | Canción Infantil para Bailar en Familia | Leo, Luna, Toby y Bombo",
@@ -53,7 +37,7 @@
       "views": 0,
       "ytUrl": "https://www.youtube.com/watch?v=Q5hj1xCzsN8",
       "thumbLocal": "img/piezas/feliz-ano-nuevo.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/Q5hj1xCzsN8/hqdefault.jpg?sqp=CPCD1dkG&rs=AOn4CLAhSRJhp6nCF65voFAfsuaPeZfFOg",
+      "thumbYoutube": "https://i9.ytimg.com/vi/Q5hj1xCzsN8/hqdefault.jpg?sqp=CJCU2tkG&rs=AOn4CLA3nCIjl6PuNPuLRL2tPVAAbrdFRA",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -69,7 +53,7 @@
       "views": 1,
       "ytUrl": "https://www.youtube.com/watch?v=hR4UpFJPw5E",
       "thumbLocal": "img/piezas/ya-vienen-reyes.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/hR4UpFJPw5E/hqdefault.jpg?sqp=CPCD1dkG&rs=AOn4CLCY4f085ay1j8rnsLtzfQMDD3Lnrg",
+      "thumbYoutube": "https://i9.ytimg.com/vi/hR4UpFJPw5E/hqdefault.jpg?sqp=CJCU2tkG&rs=AOn4CLDnC2F8I_Yev8l0bGhpVLfwqg8aWQ",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -85,7 +69,7 @@
       "views": 1,
       "ytUrl": "https://www.youtube.com/watch?v=F8tezrcpenc",
       "thumbLocal": "img/piezas/noche-magica-reyes.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/F8tezrcpenc/hqdefault.jpg?sqp=CPCD1dkG&rs=AOn4CLCgIYSSqqZYXRiyp-FtZK4PA8QKuw",
+      "thumbYoutube": "https://i9.ytimg.com/vi/F8tezrcpenc/hqdefault.jpg?sqp=CJCU2tkG&rs=AOn4CLCA4d6VNNka_Ii8DvmnAQX_oRBeTw",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -101,7 +85,7 @@
       "views": 0,
       "ytUrl": "https://www.youtube.com/watch?v=DCewUyYllfY",
       "thumbLocal": null,
-      "thumbYoutube": "https://i9.ytimg.com/vi/DCewUyYllfY/hqdefault.jpg?sqp=CPCD1dkG&rs=AOn4CLBFOPGOHSE08DeQKHhkIDf1pzBUuw",
+      "thumbYoutube": "https://i9.ytimg.com/vi/DCewUyYllfY/hqdefault.jpg?sqp=CJCU2tkG&rs=AOn4CLDIhK7Aa6a4OCg7sHfU6jI2CdiNzg",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -117,7 +101,7 @@
       "views": 1,
       "ytUrl": "https://www.youtube.com/watch?v=kocGcIyiwRY",
       "thumbLocal": "img/piezas/aventura-nieve-hd.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/kocGcIyiwRY/hqdefault.jpg?sqp=CPCD1dkG&rs=AOn4CLCVbKTTVdeqNXFOyCmJUPXyHABphA",
+      "thumbYoutube": "https://i9.ytimg.com/vi/kocGcIyiwRY/hqdefault.jpg?sqp=CJCU2tkG&rs=AOn4CLBV_xnjIVZLKTx7tGnuRq8JBlx86g",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -133,7 +117,7 @@
       "views": 0,
       "ytUrl": "https://www.youtube.com/watch?v=Yuo0ks7eEAE",
       "thumbLocal": "img/piezas/clima-hd.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/Yuo0ks7eEAE/hqdefault.jpg?sqp=CPCD1dkG&rs=AOn4CLAkZHX0OiqY3ymwgpi1zevWpmUYwQ",
+      "thumbYoutube": "https://i9.ytimg.com/vi/Yuo0ks7eEAE/hqdefault.jpg?sqp=CJCU2tkG&rs=AOn4CLCFvPbdLvMqyPgaLZFeQOK79-b3Bg",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -149,7 +133,7 @@
       "views": 2,
       "ytUrl": "https://www.youtube.com/watch?v=59E8-t6Jg9E",
       "thumbLocal": null,
-      "thumbYoutube": "https://i9.ytimg.com/vi/59E8-t6Jg9E/hqdefault.jpg?sqp=CPCD1dkG&rs=AOn4CLA2tOFgYyFjFn98ovkgwFOnIQlM8w",
+      "thumbYoutube": "https://i9.ytimg.com/vi/59E8-t6Jg9E/hqdefault.jpg?sqp=CJCU2tkG&rs=AOn4CLBbKmo-5nA2_SSW5qdpwzNgxKhbQQ",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -165,7 +149,7 @@
       "views": 0,
       "ytUrl": "https://www.youtube.com/watch?v=1EPOKWs34Kg",
       "thumbLocal": null,
-      "thumbYoutube": "https://i9.ytimg.com/vi/1EPOKWs34Kg/hqdefault.jpg?sqp=CPCD1dkG&rs=AOn4CLDGFnf-8CZkTeF8xWoF4g3bq7Q0aA",
+      "thumbYoutube": "https://i9.ytimg.com/vi/1EPOKWs34Kg/hqdefault.jpg?sqp=CJCU2tkG&rs=AOn4CLANmpmNgLCurEI8iQDuIvxPxjDRiQ",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -181,7 +165,7 @@
       "views": 1,
       "ytUrl": "https://www.youtube.com/watch?v=W3r5z_utUAo",
       "thumbLocal": null,
-      "thumbYoutube": "https://i9.ytimg.com/vi/W3r5z_utUAo/hqdefault.jpg?sqp=CPCD1dkG&rs=AOn4CLA21HbGeHBuPtybz0Xar3_yhQ5ZHQ",
+      "thumbYoutube": "https://i9.ytimg.com/vi/W3r5z_utUAo/hqdefault.jpg?sqp=CJCU2tkG&rs=AOn4CLC3hKqK7B5HcvhtRk01kFe03F6z5Q",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -197,7 +181,7 @@
       "views": 0,
       "ytUrl": "https://www.youtube.com/watch?v=q5b64nA1eGY",
       "thumbLocal": null,
-      "thumbYoutube": "https://i9.ytimg.com/vi/q5b64nA1eGY/hqdefault.jpg?sqp=CPCD1dkG&rs=AOn4CLDSZ78FUEeWLzqY4TmE0zJ0jaqwDw",
+      "thumbYoutube": "https://i9.ytimg.com/vi/q5b64nA1eGY/hqdefault.jpg?sqp=CJCU2tkG&rs=AOn4CLDBKZyiUT2DumkDvrcbSEJPVDOi7A",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -213,7 +197,7 @@
       "views": 2,
       "ytUrl": "https://www.youtube.com/watch?v=EFMimLWlbBU",
       "thumbLocal": "img/piezas/animales-salvajes.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/EFMimLWlbBU/hqdefault.jpg?sqp=CPCD1dkG&rs=AOn4CLC1vSIR_jsvfAkn_lxwPg7eU3W7Rw",
+      "thumbYoutube": "https://i9.ytimg.com/vi/EFMimLWlbBU/hqdefault.jpg?sqp=CJCU2tkG&rs=AOn4CLDvIUgpxQKG-9hqibCcnzED0ojHBQ",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -229,12 +213,42 @@
       "views": 0,
       "ytUrl": "https://www.youtube.com/watch?v=aYvQGqsa6Gw",
       "thumbLocal": "img/piezas/animales-salvajes-short.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/aYvQGqsa6Gw/hqdefault.jpg?sqp=CPCD1dkG&rs=AOn4CLBK1b9IVRsKUa4Zerg4YFLno1n_gw",
+      "thumbYoutube": "https://i9.ytimg.com/vi/aYvQGqsa6Gw/hqdefault.jpg?sqp=CJCU2tkG&rs=AOn4CLBeyAUWZOS0xixfwb7Qoq_CGC3yHQ",
+      "estadoEstreno": "programado",
+      "autorizadoWeb": true
+    },
+    {
+      "id": "WyHqzDEv_Kw",
+      "titulo": "Adivina el Animal por su Sonido | Juego Infantil de Animales | Leo, Luna, Toby y Bombo",
+      "tituloYoutube": "Adivina el Animal por su Sonido | Juego Infantil de Animales | Leo, Luna, Toby y Bombo",
+      "descripcion": "¿Serás capaz de adivinar qué animal se esconde detrás de cada sonido? 🐾🔊",
+      "publishAt": "2027-02-02T07:00:00Z",
+      "durationSec": 116,
+      "shorts": false,
+      "categoria": "cancion",
+      "views": 0,
+      "ytUrl": "https://www.youtube.com/watch?v=WyHqzDEv_Kw",
+      "thumbLocal": "img/piezas/adivina-animal-sonido.webp",
+      "thumbYoutube": "https://i9.ytimg.com/vi/WyHqzDEv_Kw/hqdefault.jpg?sqp=CJCU2tkG&rs=AOn4CLCckzzWIGCOYbmniqh9mxJ0-qTJag",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     }
   ],
   "publicados": [
+    {
+      "id": "Oi1fgcFpsW0",
+      "titulo": "¡Feliz Navidad y Próspero 2027! #Shorts #CancionesInfantiles",
+      "tituloYoutube": "¡Feliz Navidad y Próspero 2027! #Shorts #CancionesInfantiles",
+      "descripcion": "🎄✨ ¡La magia de la Navidad ya está aquí! ✨🎄",
+      "publishAt": "2026-12-30T22:45:12Z",
+      "durationSec": 16,
+      "shorts": true,
+      "categoria": "short",
+      "views": 41,
+      "ytUrl": "https://www.youtube.com/watch?v=Oi1fgcFpsW0",
+      "thumbLocal": null,
+      "thumbYoutube": "https://i.ytimg.com/vi/Oi1fgcFpsW0/hqdefault.jpg"
+    },
     {
       "id": "QheKLeP8Rb0",
       "titulo": "🎄¡FELIZ NAVIDAD! 🎅✨ Canción Infantil de Nochebuena con Leo, Luna, Toby y Bombo | Ramón del Pozo Kids",
@@ -244,7 +258,7 @@
       "durationSec": 216,
       "shorts": false,
       "categoria": "navidad",
-      "views": 430,
+      "views": 431,
       "ytUrl": "https://www.youtube.com/watch?v=QheKLeP8Rb0",
       "thumbLocal": "img/piezas/feliz-navidad.webp",
       "thumbYoutube": "https://i.ytimg.com/vi/QheKLeP8Rb0/hqdefault.jpg"
@@ -258,7 +272,7 @@
       "durationSec": 55,
       "shorts": true,
       "categoria": "short",
-      "views": 3,
+      "views": 4,
       "ytUrl": "https://www.youtube.com/watch?v=R_gZ2JMSvO4",
       "thumbLocal": null,
       "thumbYoutube": "https://i.ytimg.com/vi/R_gZ2JMSvO4/hqdefault.jpg"
@@ -314,7 +328,7 @@
       "durationSec": 54,
       "shorts": true,
       "categoria": "short",
-      "views": 31,
+      "views": 34,
       "ytUrl": "https://www.youtube.com/watch?v=s_n7YViMX0A",
       "thumbLocal": null,
       "thumbYoutube": "https://i.ytimg.com/vi/s_n7YViMX0A/hqdefault.jpg"
@@ -370,7 +384,7 @@
       "durationSec": 57,
       "shorts": true,
       "categoria": "short",
-      "views": 3,
+      "views": 4,
       "ytUrl": "https://www.youtube.com/watch?v=RZ0wqhfgiEE",
       "thumbLocal": null,
       "thumbYoutube": "https://i.ytimg.com/vi/RZ0wqhfgiEE/hqdefault.jpg"
@@ -398,7 +412,7 @@
       "durationSec": 45,
       "shorts": true,
       "categoria": "short",
-      "views": 5,
+      "views": 6,
       "ytUrl": "https://www.youtube.com/watch?v=UovHLCteGHk",
       "thumbLocal": null,
       "thumbYoutube": "https://i.ytimg.com/vi/UovHLCteGHk/hqdefault.jpg"
@@ -454,7 +468,7 @@
       "durationSec": 57,
       "shorts": true,
       "categoria": "short",
-      "views": 1,
+      "views": 3,
       "ytUrl": "https://www.youtube.com/watch?v=UiUMv44UVLw",
       "thumbLocal": null,
       "thumbYoutube": "https://i.ytimg.com/vi/UiUMv44UVLw/hqdefault.jpg"
@@ -482,7 +496,7 @@
       "durationSec": 57,
       "shorts": true,
       "categoria": "short",
-      "views": 4,
+      "views": 5,
       "ytUrl": "https://www.youtube.com/watch?v=EBKp0A4-9bQ",
       "thumbLocal": null,
       "thumbYoutube": "https://i.ytimg.com/vi/EBKp0A4-9bQ/hqdefault.jpg"
@@ -510,7 +524,7 @@
       "durationSec": 48,
       "shorts": true,
       "categoria": "short",
-      "views": 2,
+      "views": 3,
       "ytUrl": "https://www.youtube.com/watch?v=eOxrypmyHVw",
       "thumbLocal": null,
       "thumbYoutube": "https://i.ytimg.com/vi/eOxrypmyHVw/hqdefault.jpg"
@@ -538,7 +552,7 @@
       "durationSec": 57,
       "shorts": true,
       "categoria": "short",
-      "views": 3,
+      "views": 4,
       "ytUrl": "https://www.youtube.com/watch?v=P3nRH8pbtQs",
       "thumbLocal": null,
       "thumbYoutube": "https://i.ytimg.com/vi/P3nRH8pbtQs/hqdefault.jpg"
@@ -566,7 +580,7 @@
       "durationSec": 55,
       "shorts": true,
       "categoria": "short",
-      "views": 1,
+      "views": 3,
       "ytUrl": "https://www.youtube.com/watch?v=Dd3ZqRQ2vE8",
       "thumbLocal": null,
       "thumbYoutube": "https://i.ytimg.com/vi/Dd3ZqRQ2vE8/hqdefault.jpg"
@@ -650,7 +664,7 @@
       "durationSec": 59,
       "shorts": true,
       "categoria": "short",
-      "views": 1,
+      "views": 2,
       "ytUrl": "https://www.youtube.com/watch?v=zAzE465Jbhw",
       "thumbLocal": null,
       "thumbYoutube": "https://i.ytimg.com/vi/zAzE465Jbhw/hqdefault.jpg"
@@ -678,10 +692,24 @@
       "durationSec": 59,
       "shorts": true,
       "categoria": "short",
-      "views": 2,
+      "views": 3,
       "ytUrl": "https://www.youtube.com/watch?v=1uebppVAfbc",
       "thumbLocal": null,
       "thumbYoutube": "https://i.ytimg.com/vi/1uebppVAfbc/hqdefault.jpg"
+    },
+    {
+      "id": "MzLGP2MBnAQ",
+      "titulo": "Contar del 1 al 10: Los Diez Tesoros del Jardín | Cuento Infantil en Español",
+      "tituloYoutube": "Contar del 1 al 10: Los Diez Tesoros del Jardín | Cuento Infantil en Español",
+      "descripcion": "🌈 **¡LOS DIEZ TESOROS DEL JARDÍN! 🔟 | Cuento Infantil para Aprender los Números**",
+      "publishAt": "2026-11-18T07:00:28Z",
+      "durationSec": 275,
+      "shorts": false,
+      "categoria": "historia",
+      "views": 7,
+      "ytUrl": "https://www.youtube.com/watch?v=MzLGP2MBnAQ",
+      "thumbLocal": "img/piezas/tesoros.webp",
+      "thumbYoutube": "https://i.ytimg.com/vi/MzLGP2MBnAQ/hqdefault.jpg"
     },
     {
       "id": "MzLGP2MBnAQ",
@@ -738,20 +766,6 @@
       "ytUrl": "https://www.youtube.com/watch?v=5CejMQh-X6Q",
       "thumbLocal": null,
       "thumbYoutube": "https://i.ytimg.com/vi/5CejMQh-X6Q/hqdefault.jpg"
-    },
-    {
-      "id": "AT8D44PuXIs",
-      "titulo": "El Motor de las Grandes Aventuras | Cuento Infantil | Leo, Luna, Toby y Bombo",
-      "tituloYoutube": "El Motor de las Grandes Aventuras | Cuento Infantil | Leo, Luna, Toby y Bombo",
-      "descripcion": "El motor de las grandes aventuras.",
-      "publishAt": "2026-11-16T07:00:19Z",
-      "durationSec": 56,
-      "shorts": true,
-      "categoria": "short",
-      "views": 6,
-      "ytUrl": "https://www.youtube.com/watch?v=AT8D44PuXIs",
-      "thumbLocal": "img/piezas/motor.webp",
-      "thumbYoutube": "https://i.ytimg.com/vi/AT8D44PuXIs/hqdefault.jpg"
     },
     {
       "id": "2WnuTT1B518",
