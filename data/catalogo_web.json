@@ -6,14 +6,14 @@
     "url": "https://www.youtube.com/@RamonDelPozoKids",
     "zonaHoraria": "Europe/Madrid"
   },
-  "fuenteSnapshot": "2026-12-31T17:06:02Z",
+  "fuenteSnapshot": "2027-01-01T08:51:59Z",
   "notaDatos": "Generado localmente mediante YouTube Data API v3 (OAuth solo lectura). Vídeos privados sin fecha futura excluidos.",
   "estadisticasSnapshot": {
-    "fecha": "2026-12-31T17:06:02Z",
-    "vistasTotales": 7859,
-    "suscriptores": 22,
-    "videosPublicos": 42,
-    "proximosEstrenosVerificados": 14,
+    "fecha": "2027-01-01T08:51:59Z",
+    "vistasTotales": 7927,
+    "suscriptores": 26,
+    "videosPublicos": 43,
+    "proximosEstrenosVerificados": 13,
     "playlistsOficiales": 12
   },
   "destacados": [
@@ -26,23 +26,7 @@
   ],
   "proximosEstrenos": [
     {
-      "id": "Q5hj1xCzsN8",
-      "titulo": "¡Feliz Año Nuevo! | Canción Infantil para Bailar en Familia | Leo, Luna, Toby y Bombo",
-      "tituloYoutube": "¡Feliz Año Nuevo! | Canción Infantil para Bailar en Familia | Leo, Luna, Toby y Bombo",
-      "descripcion": "🎆 **¡FELIZ AÑO NUEVO! 🥳 Una celebración llena de música, alegría y diversión con Leo, Luna, Toby y Bombo.**",
-      "publishAt": "2026-12-31T23:15:00Z",
-      "durationSec": 224,
-      "shorts": false,
-      "categoria": "navidad",
-      "views": 0,
-      "ytUrl": "https://www.youtube.com/watch?v=Q5hj1xCzsN8",
-      "thumbLocal": "img/piezas/feliz-ano-nuevo.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/Q5hj1xCzsN8/hqdefault.jpg?sqp=CLyW2tkG&rs=AOn4CLCmBEabrcecXFzmDWXM7rW43ed0dg",
-      "estadoEstreno": "programado",
-      "autorizadoWeb": true
-    },
-    {
-      "id": "hR4UpFJPw5E",
+      "id": "6CPzkpEWr40",
       "titulo": "¡Ya Vienen los Reyes Magos! | Canción Infantil de Navidad en Español",
       "tituloYoutube": "¡Ya Vienen los Reyes Magos! | Canción Infantil de Navidad en Español",
       "descripcion": "🎁 **¡YA VIENEN LOS REYES MAGOS! 👑🐫 | Canción infantil de Navidad | Ramón del Pozo Kids**",
@@ -50,10 +34,10 @@
       "durationSec": 200,
       "shorts": false,
       "categoria": "navidad",
-      "views": 1,
-      "ytUrl": "https://www.youtube.com/watch?v=hR4UpFJPw5E",
+      "views": 0,
+      "ytUrl": "https://www.youtube.com/watch?v=6CPzkpEWr40",
       "thumbLocal": "img/piezas/ya-vienen-reyes.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/hR4UpFJPw5E/hqdefault.jpg?sqp=CLyW2tkG&rs=AOn4CLAh1s6RWjbl0YeStJk5O4o0KSGbAA",
+      "thumbYoutube": "https://i9.ytimg.com/vi/6CPzkpEWr40/hqdefault.jpg?sqp=CLjR3dkG&rs=AOn4CLDuteUBbfA9lMdfiXGYGfFJ5pV23g",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -69,7 +53,7 @@
       "views": 1,
       "ytUrl": "https://www.youtube.com/watch?v=F8tezrcpenc",
       "thumbLocal": "img/piezas/noche-magica-reyes.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/F8tezrcpenc/hqdefault.jpg?sqp=CLyW2tkG&rs=AOn4CLA7OWkRZZ3c9rUJV_am1eAL-Y5EmA",
+      "thumbYoutube": "https://i9.ytimg.com/vi/F8tezrcpenc/hqdefault.jpg?sqp=CLjR3dkG&rs=AOn4CLBnk8V2Iig8eIfT1aSLG10RKIhNTw",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -85,7 +69,7 @@
       "views": 0,
       "ytUrl": "https://www.youtube.com/watch?v=DCewUyYllfY",
       "thumbLocal": null,
-      "thumbYoutube": "https://i9.ytimg.com/vi/DCewUyYllfY/hqdefault.jpg?sqp=CLyW2tkG&rs=AOn4CLAHfKy68eJXRxU6UU9DmTurEa249w",
+      "thumbYoutube": "https://i9.ytimg.com/vi/DCewUyYllfY/hqdefault.jpg?sqp=CLjR3dkG&rs=AOn4CLAOItm0A2oTsYM4cbCk4tcvYQDv5A",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -101,7 +85,7 @@
       "views": 1,
       "ytUrl": "https://www.youtube.com/watch?v=kocGcIyiwRY",
       "thumbLocal": "img/piezas/aventura-nieve-hd.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/kocGcIyiwRY/hqdefault.jpg?sqp=CLyW2tkG&rs=AOn4CLA4xN6ZvKGnLbxxqnRSJ1t43Nz88g",
+      "thumbYoutube": "https://i9.ytimg.com/vi/kocGcIyiwRY/hqdefault.jpg?sqp=CLjR3dkG&rs=AOn4CLD98U4i19kOorbjPqZKqznDFVWVJw",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -117,7 +101,7 @@
       "views": 0,
       "ytUrl": "https://www.youtube.com/watch?v=Yuo0ks7eEAE",
       "thumbLocal": "img/piezas/clima-hd.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/Yuo0ks7eEAE/hqdefault.jpg?sqp=CLyW2tkG&rs=AOn4CLAhREPJUhpfKloF4_0HIJIDj251mg",
+      "thumbYoutube": "https://i9.ytimg.com/vi/Yuo0ks7eEAE/hqdefault.jpg?sqp=CLjR3dkG&rs=AOn4CLB98l-ZQmhPJKdlT3qvAzSQ1JQJQA",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -133,7 +117,7 @@
       "views": 2,
       "ytUrl": "https://www.youtube.com/watch?v=59E8-t6Jg9E",
       "thumbLocal": null,
-      "thumbYoutube": "https://i9.ytimg.com/vi/59E8-t6Jg9E/hqdefault.jpg?sqp=CLyW2tkG&rs=AOn4CLD9tUXUdYhwMIhB04_wfn601RGfAg",
+      "thumbYoutube": "https://i9.ytimg.com/vi/59E8-t6Jg9E/hqdefault.jpg?sqp=CLjR3dkG&rs=AOn4CLD9DIbZ5MBEQgUHRw1CrJQc9kcPeQ",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -149,7 +133,7 @@
       "views": 0,
       "ytUrl": "https://www.youtube.com/watch?v=1EPOKWs34Kg",
       "thumbLocal": null,
-      "thumbYoutube": "https://i9.ytimg.com/vi/1EPOKWs34Kg/hqdefault.jpg?sqp=CLyW2tkG&rs=AOn4CLAM1dnjxKSkcldJeo803bqbv5f1Rw",
+      "thumbYoutube": "https://i9.ytimg.com/vi/1EPOKWs34Kg/hqdefault.jpg?sqp=CLjR3dkG&rs=AOn4CLCyeY_dSgZ6bGr3cQNrj1tnj_n7gw",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -165,7 +149,7 @@
       "views": 1,
       "ytUrl": "https://www.youtube.com/watch?v=W3r5z_utUAo",
       "thumbLocal": null,
-      "thumbYoutube": "https://i9.ytimg.com/vi/W3r5z_utUAo/hqdefault.jpg?sqp=CLyW2tkG&rs=AOn4CLA2KAnx0A23Nb1jsrnvwsp2_3puXQ",
+      "thumbYoutube": "https://i9.ytimg.com/vi/W3r5z_utUAo/hqdefault.jpg?sqp=CLjR3dkG&rs=AOn4CLCRUtxHNzkuvYMVHjSljD7_afEsNw",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -181,7 +165,7 @@
       "views": 0,
       "ytUrl": "https://www.youtube.com/watch?v=q5b64nA1eGY",
       "thumbLocal": null,
-      "thumbYoutube": "https://i9.ytimg.com/vi/q5b64nA1eGY/hqdefault.jpg?sqp=CLyW2tkG&rs=AOn4CLDHcF7_Y03HzYfl7ThDOjBPmSAnVw",
+      "thumbYoutube": "https://i9.ytimg.com/vi/q5b64nA1eGY/hqdefault.jpg?sqp=CLjR3dkG&rs=AOn4CLCrGCkYzBVn4iSBYPSJASs5kpQRXA",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -194,10 +178,10 @@
       "durationSec": 115,
       "shorts": false,
       "categoria": "cancion",
-      "views": 2,
+      "views": 3,
       "ytUrl": "https://www.youtube.com/watch?v=EFMimLWlbBU",
       "thumbLocal": "img/piezas/animales-salvajes.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/EFMimLWlbBU/hqdefault.jpg?sqp=CLyW2tkG&rs=AOn4CLB9zPqF86hVwEfD4r5j6JAt9GUFNQ",
+      "thumbYoutube": "https://i9.ytimg.com/vi/EFMimLWlbBU/hqdefault.jpg?sqp=CLjR3dkG&rs=AOn4CLDr1tAWqArBVxjj25_YbijTptUXSQ",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -213,7 +197,7 @@
       "views": 0,
       "ytUrl": "https://www.youtube.com/watch?v=aYvQGqsa6Gw",
       "thumbLocal": "img/piezas/animales-salvajes-short.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/aYvQGqsa6Gw/hqdefault.jpg?sqp=CLyW2tkG&rs=AOn4CLBpwNtI7N2NonboSgqtaKecZzfowg",
+      "thumbYoutube": "https://i9.ytimg.com/vi/aYvQGqsa6Gw/hqdefault.jpg?sqp=CLjR3dkG&rs=AOn4CLAf_5EFBgGtudxXWmBok0WQ68ZefQ",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -229,7 +213,7 @@
       "views": 0,
       "ytUrl": "https://www.youtube.com/watch?v=WyHqzDEv_Kw",
       "thumbLocal": "img/piezas/adivina-animal-sonido.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/WyHqzDEv_Kw/hqdefault.jpg?sqp=CLyW2tkG&rs=AOn4CLDR0h79gVtMcf3TUaYP44UCuxjpcw",
+      "thumbYoutube": "https://i9.ytimg.com/vi/WyHqzDEv_Kw/hqdefault.jpg?sqp=CLjR3dkG&rs=AOn4CLDfqtfc4RCC24YyyfUrGR85B6_BgA",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     },
@@ -245,12 +229,26 @@
       "views": 0,
       "ytUrl": "https://www.youtube.com/watch?v=TsI2V8Zjm2k",
       "thumbLocal": "img/piezas/adivina-animal-sonido-short.webp",
-      "thumbYoutube": "https://i9.ytimg.com/vi/TsI2V8Zjm2k/hqdefault.jpg?sqp=CLyW2tkG&rs=AOn4CLBBz2xEFqrMve-EXvG5zMquqXd5KA",
+      "thumbYoutube": "https://i9.ytimg.com/vi/TsI2V8Zjm2k/hqdefault.jpg?sqp=CLjR3dkG&rs=AOn4CLArQFpDPzW8u3ElGBaPmwLX1Atevg",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     }
   ],
   "publicados": [
+    {
+      "id": "Q5hj1xCzsN8",
+      "titulo": "¡Feliz Año Nuevo! | Canción Infantil para Bailar en Familia | Leo, Luna, Toby y Bombo",
+      "tituloYoutube": "¡Feliz Año Nuevo! | Canción Infantil para Bailar en Familia | Leo, Luna, Toby y Bombo",
+      "descripcion": "🎆 **¡FELIZ AÑO NUEVO! 🥳 Una celebración llena de música, alegría y diversión con Leo, Luna, Toby y Bombo.**",
+      "publishAt": "2026-12-31T23:15:14Z",
+      "durationSec": 224,
+      "shorts": false,
+      "categoria": "navidad",
+      "views": 538,
+      "ytUrl": "https://www.youtube.com/watch?v=Q5hj1xCzsN8",
+      "thumbLocal": "img/piezas/feliz-ano-nuevo.webp",
+      "thumbYoutube": "https://i.ytimg.com/vi/Q5hj1xCzsN8/hqdefault.jpg"
+    },
     {
       "id": "Oi1fgcFpsW0",
       "titulo": "¡Feliz Navidad y Próspero 2027! #Shorts #CancionesInfantiles",
@@ -260,7 +258,7 @@
       "durationSec": 16,
       "shorts": true,
       "categoria": "short",
-      "views": 44,
+      "views": 110,
       "ytUrl": "https://www.youtube.com/watch?v=Oi1fgcFpsW0",
       "thumbLocal": null,
       "thumbYoutube": "https://i.ytimg.com/vi/Oi1fgcFpsW0/hqdefault.jpg"
@@ -274,7 +272,7 @@
       "durationSec": 216,
       "shorts": false,
       "categoria": "navidad",
-      "views": 431,
+      "views": 432,
       "ytUrl": "https://www.youtube.com/watch?v=QheKLeP8Rb0",
       "thumbLocal": "img/piezas/feliz-navidad.webp",
       "thumbYoutube": "https://i.ytimg.com/vi/QheKLeP8Rb0/hqdefault.jpg"
@@ -302,7 +300,7 @@
       "durationSec": 342,
       "shorts": false,
       "categoria": "aprender",
-      "views": 1,
+      "views": 2,
       "ytUrl": "https://www.youtube.com/watch?v=FPfOcMTRXns",
       "thumbLocal": "img/piezas/habitos.webp",
       "thumbYoutube": "https://i.ytimg.com/vi/FPfOcMTRXns/hqdefault.jpg"
@@ -442,7 +440,7 @@
       "durationSec": 144,
       "shorts": false,
       "categoria": "navidad",
-      "views": 8,
+      "views": 9,
       "ytUrl": "https://www.youtube.com/watch?v=5dLUnVMN8i8",
       "thumbLocal": "img/piezas/santa-claus.webp",
       "thumbYoutube": "https://i.ytimg.com/vi/5dLUnVMN8i8/hqdefault.jpg"
@@ -456,7 +454,7 @@
       "durationSec": 50,
       "shorts": true,
       "categoria": "short",
-      "views": 8,
+      "views": 9,
       "ytUrl": "https://www.youtube.com/watch?v=eCefAUH59vE",
       "thumbLocal": null,
       "thumbYoutube": "https://i.ytimg.com/vi/eCefAUH59vE/hqdefault.jpg"
@@ -638,7 +636,7 @@
       "durationSec": 154,
       "shorts": false,
       "categoria": "aprender",
-      "views": 1322,
+      "views": 1323,
       "ytUrl": "https://www.youtube.com/watch?v=KqDFJlObFqw",
       "thumbLocal": "img/piezas/animales.webp",
       "thumbYoutube": "https://i.ytimg.com/vi/KqDFJlObFqw/hqdefault.jpg"
@@ -764,7 +762,7 @@
       "durationSec": 157,
       "shorts": false,
       "categoria": "aprender",
-      "views": 2396,
+      "views": 2400,
       "ytUrl": "https://www.youtube.com/watch?v=3zSWV_DUxSw",
       "thumbLocal": "img/piezas/numeros.webp",
       "thumbYoutube": "https://i.ytimg.com/vi/3zSWV_DUxSw/hqdefault.jpg"
@@ -778,7 +776,7 @@
       "durationSec": 157,
       "shorts": false,
       "categoria": "aprender",
-      "views": 2396,
+      "views": 2400,
       "ytUrl": "https://www.youtube.com/watch?v=3zSWV_DUxSw",
       "thumbLocal": "img/piezas/numeros.webp",
       "thumbYoutube": "https://i.ytimg.com/vi/3zSWV_DUxSw/hqdefault.jpg"
