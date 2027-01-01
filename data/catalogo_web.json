@@ -13,7 +13,7 @@
     "vistasTotales": 7927,
     "suscriptores": 26,
     "videosPublicos": 43,
-    "proximosEstrenosVerificados": 13,
+    "proximosEstrenosVerificados": 14,
     "playlistsOficiales": 12
   },
   "destacados": [
@@ -230,6 +230,22 @@
       "ytUrl": "https://www.youtube.com/watch?v=TsI2V8Zjm2k",
       "thumbLocal": "img/piezas/adivina-animal-sonido-short.webp",
       "thumbYoutube": "https://i9.ytimg.com/vi/TsI2V8Zjm2k/hqdefault.jpg?sqp=CLjR3dkG&rs=AOn4CLArQFpDPzW8u3ElGBaPmwLX1Atevg",
+      "estadoEstreno": "programado",
+      "autorizadoWeb": true
+    },
+    {
+      "id": "TEl2CFFkkdU",
+      "titulo": "☁️ ¡El Ladrón de Sonidos! 🎼 | Canción Infantil de Música y Diversión | Ramón del Pozo Kids",
+      "tituloYoutube": "☁️ ¡El Ladrón de Sonidos! 🎼 | Canción Infantil de Música y Diversión | Ramón del Pozo Kids",
+      "descripcion": "☁️🎶 ¡Cuidado! ¡Ha llegado el LADRÓN DE SONIDOS! Leo, Luna, Toby y Bombo descubren los sonidos de los animales, la lluvia y los instrumentos musicales.",
+      "publishAt": "2027-02-06T07:00:00Z",
+      "durationSec": 90,
+      "shorts": false,
+      "categoria": "aprender",
+      "views": 0,
+      "ytUrl": "https://www.youtube.com/watch?v=TEl2CFFkkdU",
+      "thumbLocal": "img/piezas/el-ladron-de-sonidos.webp",
+      "thumbYoutube": "https://i.ytimg.com/vi/TEl2CFFkkdU/hqdefault.jpg",
       "estadoEstreno": "programado",
       "autorizadoWeb": true
     }
